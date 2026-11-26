@@ -24,6 +24,12 @@ a{color:var(--accent)}
 .app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
 aside{border-right:1px solid var(--line);background:var(--panel);padding:22px 16px;position:sticky;top:0;height:100vh;overflow:auto}
 .brand{font-weight:700;font-size:16px;line-height:1.25;margin:0 8px 4px}
+.sidebar-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:0 8px 4px;min-width:0}
+.sidebar-heading .brand{margin:0;min-width:0}
+.language-switch{display:inline-flex;flex-shrink:0;gap:2px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.language-switch button{border:0;border-radius:5px;padding:5px 6px;background:transparent;color:var(--muted);font:inherit;font-size:12px;line-height:1.2;cursor:pointer}
+.language-switch button:hover{color:var(--ink)}
+.language-switch button[aria-pressed="true"]{background:var(--soft);color:var(--accent-ink);font-weight:600}
 .brand-sub{color:var(--muted);font-size:12.5px;margin:0 8px 22px}
 nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px;margin-bottom:2px}
 nav a:hover{background:var(--bg)}
