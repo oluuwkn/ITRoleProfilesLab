@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-i18n="meta.title">IT Role Profiles Lab - устойчивость технологических профилей IT-ролей</title>
-<script src="i18n.js?v=1cb437b7fa34"></script><meta name="description" content="Исследовательская среда: технологические профили семи IT-ролей по Stack Overflow Developer Survey 2025 и их устойчивость к выбору метрики, порога, фона и состава выборки." data-i18n-content="meta.description">
+<script src="i18n.js?v=4c9b33c91153"></script><meta name="description" content="Исследовательская среда: технологические профили семи IT-ролей по Stack Overflow Developer Survey 2025 и их устойчивость к выбору метрики, порога, фона и состава выборки." data-i18n-content="meta.description">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2c242cb70d12">
+<link rel="stylesheet" href="styles.css?v=75102eed942d">
 </head>
 <body>
 <div class="app">
@@ -63,7 +63,7 @@
   <section id="v-profiles" data-view hidden>
     <p class="kicker" data-i18n="profiles.kicker">Профили ролей</p>
     <h1 data-i18n="profiles.title">Профиль роли</h1>
-    <p class="lead" data-i18n="profiles.lead">Выберите роль и правило расчета. Таблица пересчитывается по тем же формулам, что и в статье.</p>
+    <p class="lead" data-i18n="profiles.lead">Выберите роль и правило расчёта. Показатели определены в разделе «Данные и методика».</p>
     <div class="panel">
       <div class="controls">
         <div>
@@ -73,8 +73,8 @@
 <label for="p-cat" data-i18n="profiles.category">Категория</label><select id="p-cat"></select>
 </div>
         <div>
-<label for="p-den" data-i18n="profiles.denominator">Знаменатель</label><select id="p-den"><option value="p" data-i18n="profiles.option.p">p - доля респондентов</option>
-<option value="f" data-i18n="profiles.option.f">f - доля упоминаний</option></select>
+<label for="p-den" data-i18n="profiles.denominator">Знаменатель</label><select id="p-den"><option value="p" data-i18n="profiles.option.p">p (респонденты)</option>
+<option value="f" data-i18n="profiles.option.f">f (упоминания)</option></select>
 </div>
         <div>
 <label for="p-bg" data-i18n="profiles.reference">Общий фон</label><select id="p-bg"><option value="inclusive" data-i18n="profiles.option.inclusive">все ответившие</option>
@@ -87,7 +87,7 @@
         <div>
 <label for="p-t" data-i18n="profiles.threshold">Порог отбора</label><select id="p-t"></select>
 </div>
-        <div>
+        <div class="score-sort-control">
 <label for="p-sort" data-i18n="profiles.sort">Сортировать по</label><select id="p-sort"><option value="freq" data-i18n="profiles.option.frequency">доле</option>
 <option value="ratio" data-i18n="profiles.option.ratio">отношению L</option>
 <option value="log" selected>Slog</option>
@@ -121,7 +121,7 @@
   <section id="v-methods" data-view hidden>
     <p class="kicker" data-i18n="methods.kicker">Сравнение правил</p>
     <h1 data-i18n="methods.title">Насколько похожи рейтинги</h1>
-    <p class="lead" data-i18n="methods.lead">Корреляции Спирмена между пятью правилами на одном отобранном наборе технологий и разложение дисперсии ln Slog на вклад распространенности и специфичности.</p>
+    <p class="lead" data-i18n="methods.lead">Базовая конфигурация: полный файл, доля респондентов, включающий роль фон. Порог матрицы выбирается ниже. Фильтры профиля на этот раздел не влияют.</p>
     <div class="panel"><div class="controls">
       <div>
 <label for="m-role" data-i18n="methods.role">Роль</label><select id="m-role"></select>
@@ -149,7 +149,7 @@
         <div class="legend">
 <span><i class="sw" style="background:var(--accent)"></i>Var(ln p)</span><span><i class="sw" style="background:#14B8A6"></i>Var(ln ln(1+L))</span><span><i class="sw" style="background:#F59E0B"></i>2·Cov</span>
 </div>
-        <p class="note" data-i18n="methods.note">Доли делятся на общую дисперсию. При отрицательной ковариации доля Var(ln p) может превышать 1. Это алгебраическое разложение, а не причинные вклады.</p>
+        <p class="note" data-i18n="methods.note">Разложение рассчитано для полного файла, доли респондентов, включающего фона и порога 4%, независимо от выбранного порога матрицы. Доли делятся на общую дисперсию. При отрицательной ковариации доля Var(ln p) может превышать 1. Это алгебраическое разложение, а не причинные вклады.</p>
 </div>
     </div>
   </section>
@@ -158,7 +158,7 @@
   <section id="v-stability" data-view hidden>
     <p class="kicker" data-i18n="stability.kicker">Устойчивость</p>
     <h1 data-i18n="stability.title">Что сохраняется при пересчетах</h1>
-    <p class="lead" data-i18n="stability.lead">Доля бутстреп-повторов, в которых исходный top-10 сохранился полностью (с учетом связанных рангов, без учета внутреннего порядка), а также влияние фона и полноты ответов.</p>
+    <p class="lead" data-i18n="stability.lead">Базовая конфигурация бутстрепа: полный файл, доля респондентов, включающий роль фон, порог 4%. Таблица показывает сохранение top-10; ниже представлены отдельные сравнения фона и полноты ответов.</p>
     <div class="panel"><div class="controls">
       <div>
 <label for="s-scope" data-i18n="stability.scope">Набор</label><select id="s-scope"></select>
@@ -170,7 +170,7 @@
     </div></div>
     <div class="panel tablebox">
 <table id="s-table" class="heat"></table>
-      <p class="note" data-i18n="stability.mcNote">Стандартная ошибка Монте-Карло для доли при 1 000 повторах не превышает 0,016. Интервалы условны на наблюдаемые размеры страт DevType.</p>
+      <p class="note" data-i18n="stability.mcNote">Бутстреп-таблица: полный файл, доля респондентов, включающий фон, порог 4%; настройки профиля на неё не влияют. Показаны готовые сводки, новые повторы в браузере не выполняются. Стандартная ошибка Монте-Карло для доли при 1 000 повторах не превышает 0,016. Интервалы условны на наблюдаемые размеры страт DevType.</p>
 </div>
     <h2 data-i18n="stability.referenceHeading">Фон и полнота ответов</h2>
     <div class="panel"><div class="controls" style="max-width:640px">
@@ -210,6 +210,6 @@ python run_analysis.py --csv survey_results_public.csv \
 </main>
 </div>
 <script src="data.js?v=2b6ebbcee3ce"></script>
-<script src="app.js?v=6994d093b10d"></script>
+<script src="app.js?v=7934d72c7e6f"></script>
 </body>
 </html>

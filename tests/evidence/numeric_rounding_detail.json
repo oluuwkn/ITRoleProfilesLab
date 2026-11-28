@@ -1,0 +1,14 @@
+{
+  "role": "frontend",
+  "category": "cloud_tools",
+  "technology": "Kubernetes",
+  "export_frequency": 0.142857,
+  "export_ratio": 0.49556,
+  "python_frequency": 0.1428571428571428,
+  "python_ratio": 0.4955567812710669,
+  "client_unrounded_log_score": 0.05750004516334717,
+  "python_log_score": 0.0574997952074374,
+  "displayed_log_score": 0.058,
+  "display_absolute_difference": 0.000500204792562603,
+  "unrounded_score_difference": 2.4995590976878423e-07
+}

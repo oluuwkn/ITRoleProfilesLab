@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node tests/verify.cjs && node tests/interface.cjs && node tests/review_ui.cjs",
+    "test:profiles": "node tests/verify.cjs",
+    "test:interface": "node tests/interface.cjs",
+    "test:review": "node tests/review_ui.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

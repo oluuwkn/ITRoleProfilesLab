@@ -103,3 +103,9 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:
   .grid2{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+/* Keep scientific score labels compact without changing numeric columns. */
+th sub, td sub{font-size:.75em;line-height:0;vertical-align:sub}
+
+.controls .score-sort-control{grid-column:span 2}
+@media(max-width:560px){.controls .score-sort-control{grid-column:1 / -1}}
