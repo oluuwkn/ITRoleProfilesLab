@@ -1,40 +1,40 @@
-Проверка IT Role Profiles Lab, версия web-review-2026-11-28
+IT Role Profiles Lab verification, version web-review-2026-11-28
 
-Основа реализации: публичный коммит 19b36b41020625e89d8a6c454693064aa8b277c1.
-Версия изменяет только подписи, пояснения, индексы и оформление; data.js не меняется.
-Этот каталог содержит исходники проверок и эталоны для версии сайта,
-зафиксированной содержащим их коммитом. Для определения версии: git rev-parse HEAD.
-Полный хеш проверенного коммита указан в сопроводительной статье.
-Старый коммит 19b36b4 указан только как источник исходной реализации.
+Implementation base: public commit 19b36b41020625e89d8a6c454693064aa8b277c1.
+This version changes only labels, explanatory text, subscripts and styling; data.js is unchanged.
+This directory contains the test sources and reference data for the site version
+recorded by the commit that contains them. To identify the version: git rev-parse HEAD.
+The full hash of the verified commit is given in the accompanying paper.
+The earlier commit 19b36b4 is cited only as the source of the original implementation.
 
-ЗАПУСК В КОРНЕ РЕПОЗИТОРИЯ
-Требуются Node.js/npm и Microsoft Edge:
+RUNNING FROM THE REPOSITORY ROOT
+Requires Node.js/npm and Microsoft Edge:
 npm install
 npm test
-При нестандартном расположении браузера задайте ITROLE_BROWSER_PATH.
-Запуск создает локальный HTTP-сервер; при завершении он закрывается.
-Результаты и скриншоты записываются в tests/artifacts/ (не входят в Git).
+If the browser is installed in a non-standard location, set ITROLE_BROWSER_PATH.
+The run starts a local HTTP server, which is shut down when the run finishes.
+Results and screenshots are written to tests/artifacts/ (not tracked in Git).
 
-СОСТАВ
-verify.cjs — 140 сценариев базовой конфигурации (7 ролей x 4 категории x 5 правил),
-проверка состава, минимальных рангов, числовых отклонений и измерение обработчика.
-interface.cjs — 21 проверка числовой регрессии, фильтров, перевода, навигации,
-хранения языка и мобильной ширины.
-review_ui.cjs — 9 проверок новых подписей, индексов, независимости параметров
-и обновления без перезагрузки и запросов за аналитическими данными.
-fixtures.json — эталоны, полученные из reference/scores_full_precision.csv.
-reference/build_fixtures.py — повторная подготовка эталонов, стандартная библиотека Python.
-baseline/ — сохраненный русский интерфейс до локализации для регрессионного сравнения.
-evidence/ — зафиксированные результаты запуска и пример влияния экспортной точности.
-MANIFEST.sha256.json — контрольные суммы проверенной версии и тестовых файлов
-относительно корня репозитория; текст нормализуется CRLF -> LF перед хешированием.
-Сам манифест в себя не включается. Проверка: python tests/verify_manifest.py.
+CONTENTS
+verify.cjs — 140 baseline-configuration scenarios (7 roles x 4 categories x 5 rules):
+checks of set composition, minimum ranks and numerical deviations, plus handler timing.
+interface.cjs — 21 checks covering numerical regression, filters, translation, navigation,
+language persistence and mobile width.
+review_ui.cjs — 9 checks of the new labels, subscripts, parameter independence,
+and updates without page reload or requests for analytical data.
+fixtures.json — reference values derived from reference/scores_full_precision.csv.
+reference/build_fixtures.py — regenerates the reference values using only the Python standard library.
+baseline/ — saved Russian interface from before localization, used for regression comparison.
+evidence/ — recorded run results and an example of the effect of export precision.
+MANIFEST.sha256.json — checksums of the verified version and test files,
+relative to the repository root; text is normalized from CRLF to LF before hashing.
+The manifest does not include itself. To verify: python tests/verify_manifest.py.
 
-ГРАНИЦЫ
-140 сценариев относятся к полной выборке, доле респондентов, включающему фону
-и порогу 4%. Другие сочетания охвачены отдельными представительными проверками,
-а не исчерпывающим перебором. Эталоны — сохраненные результаты Python, а не новая
-обработка исходных ответов. Проверка профилей не устанавливает релевантность профессии.
-Использован один движок Chromium/Edge, мобильная ширина эмулировалась.
-Время обработчика исключает загрузку сети и отрисовку пикселей и меняется от запуска.
-Индивидуальные ответы и текст статьи не включены.
+LIMITATIONS
+The 140 scenarios cover the full sample, respondent share, role-inclusive background
+and a 4% threshold. Other combinations are covered by separate representative checks,
+not by exhaustive enumeration. The reference values are saved Python results, not a fresh
+processing of the raw survey responses. Profile verification does not establish occupational relevance.
+A single engine (Chromium/Edge) was used; mobile width was emulated.
+Handler time excludes network loading and pixel rendering and varies between runs.
+Individual responses and the paper text are not included.
