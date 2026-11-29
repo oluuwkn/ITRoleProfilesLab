@@ -1,7 +1,8 @@
-IT Role Profiles Lab verification, version web-review-2026-11-28
+IT Role Profiles Lab verification, version localization-rename-2026-11-29
 
 Implementation base: public commit 19b36b41020625e89d8a6c454693064aa8b277c1.
-This version changes only labels, explanatory text, subscripts and styling; data.js is unchanged.
+The localization module is loc_ru_en.js; its script reference and loading checks are updated.
+Numerical data and calculation rules are unchanged.
 This directory contains the test sources and reference data for the site version
 recorded by the commit that contains them. To identify the version: git rev-parse HEAD.
 The full hash of the verified commit is given in the accompanying paper.
@@ -25,7 +26,8 @@ and updates without page reload or requests for analytical data.
 fixtures.json — reference values derived from reference/scores_full_precision.csv.
 reference/build_fixtures.py — regenerates the reference values using only the Python standard library.
 baseline/ — saved Russian interface from before localization, used for regression comparison.
-evidence/ — recorded run results and an example of the effect of export precision.
+evidence/ — historical run results from 2026-11-28 and an export-precision example.
+Fresh runs write their results to artifacts/; historical evidence is not overwritten.
 MANIFEST.sha256.json — checksums of the verified version and test files,
 relative to the repository root; text is normalized from CRLF to LF before hashing.
 The manifest does not include itself. To verify: python tests/verify_manifest.py.

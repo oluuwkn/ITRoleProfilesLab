@@ -29,6 +29,7 @@ async function main(){
   const page=await context.newPage(),base=await context.newPage();
   await page.goto(url+'/?lang=ru');await base.goto(url+'/baseline/');
   await page.waitForSelector('#p-table tbody tr',{state:'attached'});assert.equal(await page.locator('html').getAttribute('lang'),'ru');
+  assert.equal(await page.locator('script[src^="loc_ru_en.js"]').count(),1);assert.equal(await page.locator('script[src^="i18n.js"]').count(),0);
   assert.deepEqual(await snapshot(page),await snapshot(base));ok('Russian table values match the original site');
   const configurations=[
    {'p-role':'embedded','p-cat':'all_categories','p-t':.025,'p-sort':'ratio'},
