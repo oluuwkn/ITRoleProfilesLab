@@ -38,7 +38,7 @@ full,fullstack,p,inclusive,languages,log,JavaScript,languages,0.7309907493048854
 full,fullstack,p,inclusive,languages,log,HTML/CSS,languages,0.6980501077012284,2,20
 full,fullstack,p,inclusive,languages,log,TypeScript,languages,0.5815244877942439,3,20
 full,fullstack,p,inclusive,languages,log,SQL,languages,0.5812362908958494,4,20
-full,fullstack,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.30388450959081736,5,20
+full,fullstack,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.3038845095908174,5,20
 full,fullstack,p,inclusive,languages,sqrt,JavaScript,languages,0.9987784842025639,1,20
 full,fullstack,p,inclusive,languages,sqrt,HTML/CSS,languages,0.9519564320640237,2,20
 full,fullstack,p,inclusive,languages,sqrt,SQL,languages,0.8036327347187657,3,20
@@ -62,7 +62,7 @@ full,fullstack,p,inclusive,databases,ratio,Redis,databases,1.0588905592389233,5,
 full,fullstack,p,inclusive,databases,log,PostgreSQL,databases,0.4033894498853038,1,16
 full,fullstack,p,inclusive,databases,log,MySQL,databases,0.320338382396557,2,16
 full,fullstack,p,inclusive,databases,log,Microsoft SQL Server,databases,0.27157392601950037,3,16
-full,fullstack,p,inclusive,databases,log,SQLite,databases,0.24496750971264572,4,16
+full,fullstack,p,inclusive,databases,log,SQLite,databases,0.24496750971264578,4,16
 full,fullstack,p,inclusive,databases,log,Redis,databases,0.2189634729024023,5,16
 full,fullstack,p,inclusive,databases,sqrt,PostgreSQL,databases,0.5802453617199824,1,16
 full,fullstack,p,inclusive,databases,sqrt,MySQL,databases,0.45580644398721526,2,16
@@ -134,9 +134,9 @@ full,fullstack,p,excluded,all_categories,ratio,Vite,cloud_tools,2.04388259148433
 full,fullstack,p,excluded,all_categories,ratio,TypeScript,languages,1.8139903312741226,3,97
 full,fullstack,p,excluded,all_categories,ratio,PHP,languages,1.802312651507738,4,97
 full,fullstack,p,excluded,all_categories,ratio,Vercel,cloud_tools,1.72640730244561,5,97
-full,fullstack,p,excluded,all_categories,log,JavaScript,languages,0.7999948909262469,1,97
+full,fullstack,p,excluded,all_categories,log,JavaScript,languages,0.799994890926247,1,97
 full,fullstack,p,excluded,all_categories,log,HTML/CSS,languages,0.7670677129686234,2,97
-full,fullstack,p,excluded,all_categories,log,npm,cloud_tools,0.6677589161268436,3,97
+full,fullstack,p,excluded,all_categories,log,npm,cloud_tools,0.6677589161268435,3,97
 full,fullstack,p,excluded,all_categories,log,TypeScript,languages,0.6654348198126019,4,97
 full,fullstack,p,excluded,all_categories,log,SQL,languages,0.6212490939512586,5,97
 full,fullstack,p,excluded,all_categories,sqrt,JavaScript,languages,1.0688034664684827,1,97
@@ -159,7 +159,7 @@ full,fullstack,p,excluded,languages,ratio,PHP,languages,1.802312651507738,2,20
 full,fullstack,p,excluded,languages,ratio,HTML/CSS,languages,1.5310004521948657,3,20
 full,fullstack,p,excluded,languages,ratio,JavaScript,languages,1.5045138732609564,4,20
 full,fullstack,p,excluded,languages,ratio,C#,languages,1.4428214486321365,5,20
-full,fullstack,p,excluded,languages,log,JavaScript,languages,0.7999948909262469,1,20
+full,fullstack,p,excluded,languages,log,JavaScript,languages,0.799994890926247,1,20
 full,fullstack,p,excluded,languages,log,HTML/CSS,languages,0.7670677129686234,2,20
 full,fullstack,p,excluded,languages,log,TypeScript,languages,0.6654348198126019,3,20
 full,fullstack,p,excluded,languages,log,SQL,languages,0.6212490939512586,4,20
@@ -234,7 +234,7 @@ full,fullstack,p,excluded,cloud_tools,ratio,Vite,cloud_tools,2.0438825914843366,
 full,fullstack,p,excluded,cloud_tools,ratio,Vercel,cloud_tools,1.72640730244561,3,37
 full,fullstack,p,excluded,cloud_tools,ratio,pnpm,cloud_tools,1.718993361551857,4,37
 full,fullstack,p,excluded,cloud_tools,ratio,Yarn,cloud_tools,1.668315511734481,5,37
-full,fullstack,p,excluded,cloud_tools,log,npm,cloud_tools,0.6677589161268436,1,37
+full,fullstack,p,excluded,cloud_tools,log,npm,cloud_tools,0.6677589161268435,1,37
 full,fullstack,p,excluded,cloud_tools,log,Docker,cloud_tools,0.5243100323347768,2,37
 full,fullstack,p,excluded,cloud_tools,log,Vite,cloud_tools,0.4395263415923931,3,37
 full,fullstack,p,excluded,cloud_tools,log,Webpack,cloud_tools,0.35067194777888655,4,37
@@ -263,7 +263,7 @@ full,fullstack,f,inclusive,all_categories,log,PostgreSQL,databases,0.11800235898
 full,fullstack,f,inclusive,all_categories,log,JavaScript,languages,0.10663813195205092,2,31
 full,fullstack,f,inclusive,all_categories,log,HTML/CSS,languages,0.1018445458151968,3,31
 full,fullstack,f,inclusive,all_categories,log,MySQL,databases,0.09369393796136379,4,31
-full,fullstack,f,inclusive,all_categories,log,Node.js,web,0.09196594135225347,5,31
+full,fullstack,f,inclusive,all_categories,log,Node.js,web,0.09196594135225349,5,31
 full,fullstack,f,inclusive,all_categories,sqrt,PostgreSQL,databases,0.16907235587172387,1,31
 full,fullstack,f,inclusive,all_categories,sqrt,JavaScript,languages,0.14744202505660334,2,31
 full,fullstack,f,inclusive,all_categories,sqrt,HTML/CSS,languages,0.1405300437776673,3,31
@@ -334,7 +334,7 @@ full,fullstack,f,inclusive,web,ratio,jQuery,web,1.1307033826374937,2,9
 full,fullstack,f,inclusive,web,ratio,Angular,web,1.1090689066880948,3,9
 full,fullstack,f,inclusive,web,ratio,ASP.NET Core,web,1.0985159714977528,4,9
 full,fullstack,f,inclusive,web,ratio,Vue.js,web,1.0834763657997155,5,9
-full,fullstack,f,inclusive,web,log,Node.js,web,0.09196594135225347,1,9
+full,fullstack,f,inclusive,web,log,Node.js,web,0.09196594135225349,1,9
 full,fullstack,f,inclusive,web,log,React,web,0.08907051120954389,2,9
 full,fullstack,f,inclusive,web,log,jQuery,web,0.054485247642255236,3,9
 full,fullstack,f,inclusive,web,log,Next.js,web,0.04382137852402792,4,9
@@ -387,8 +387,8 @@ full,fullstack,f,excluded,all_categories,ratio,JavaScript,languages,1.3714139917
 full,fullstack,f,excluded,all_categories,log,PostgreSQL,databases,0.11935005423487748,1,31
 full,fullstack,f,excluded,all_categories,log,JavaScript,languages,0.1147470542587839,2,31
 full,fullstack,f,excluded,all_categories,log,HTML/CSS,languages,0.11005378956792199,3,31
-full,fullstack,f,excluded,all_categories,log,MySQL,databases,0.09657501309375967,4,31
-full,fullstack,f,excluded,all_categories,log,TypeScript,languages,0.0957229499238099,5,31
+full,fullstack,f,excluded,all_categories,log,MySQL,databases,0.09657501309375965,4,31
+full,fullstack,f,excluded,all_categories,log,TypeScript,languages,0.09572294992380989,5,31
 full,fullstack,f,excluded,all_categories,sqrt,PostgreSQL,databases,0.1704203167221382,1,31
 full,fullstack,f,excluded,all_categories,sqrt,JavaScript,languages,0.15562176350710513,2,31
 full,fullstack,f,excluded,all_categories,sqrt,HTML/CSS,languages,0.1488189738340431,3,31
@@ -411,9 +411,9 @@ full,fullstack,f,excluded,languages,ratio,JavaScript,languages,1.371413991741610
 full,fullstack,f,excluded,languages,ratio,C#,languages,1.315179313003122,5,9
 full,fullstack,f,excluded,languages,log,JavaScript,languages,0.1147470542587839,1,9
 full,fullstack,f,excluded,languages,log,HTML/CSS,languages,0.11005378956792199,2,9
-full,fullstack,f,excluded,languages,log,TypeScript,languages,0.0957229499238099,3,9
+full,fullstack,f,excluded,languages,log,TypeScript,languages,0.09572294992380989,3,9
 full,fullstack,f,excluded,languages,log,SQL,languages,0.08896822201343987,4,9
-full,fullstack,f,excluded,languages,log,C#,languages,0.045795062005656036,5,9
+full,fullstack,f,excluded,languages,log,C#,languages,0.04579506200565604,5,9
 full,fullstack,f,excluded,languages,sqrt,JavaScript,languages,0.15562176350710513,1,9
 full,fullstack,f,excluded,languages,sqrt,HTML/CSS,languages,0.1488189738340431,2,9
 full,fullstack,f,excluded,languages,sqrt,TypeScript,languages,0.12613091087718994,3,9
@@ -435,7 +435,7 @@ full,fullstack,f,excluded,databases,ratio,MySQL,databases,1.1330779845884347,3,8
 full,fullstack,f,excluded,databases,ratio,Redis,databases,1.1213238261690242,4,8
 full,fullstack,f,excluded,databases,ratio,MongoDB,databases,1.115269564523231,5,8
 full,fullstack,f,excluded,databases,log,PostgreSQL,databases,0.11935005423487748,1,8
-full,fullstack,f,excluded,databases,log,MySQL,databases,0.09657501309375967,2,8
+full,fullstack,f,excluded,databases,log,MySQL,databases,0.09657501309375965,2,8
 full,fullstack,f,excluded,databases,log,Microsoft SQL Server,databases,0.08440059230791977,3,8
 full,fullstack,f,excluded,databases,log,SQLite,databases,0.07093988988746555,4,8
 full,fullstack,f,excluded,databases,log,Redis,databases,0.06584463522678316,5,8
@@ -536,8 +536,8 @@ full,backend,p,inclusive,languages,ratio,Java,languages,1.237694422840958,4,19
 full,backend,p,inclusive,languages,ratio,Ruby,languages,1.1077960893069623,5,19
 full,backend,p,inclusive,languages,log,SQL,languages,0.4692990370625864,1,19
 full,backend,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.3605726052689633,2,19
-full,backend,p,inclusive,languages,log,Python,languages,0.3590745728035157,3,19
-full,backend,p,inclusive,languages,log,JavaScript,languages,0.34961021514730417,4,19
+full,backend,p,inclusive,languages,log,Python,languages,0.35907457280351573,3,19
+full,backend,p,inclusive,languages,log,JavaScript,languages,0.3496102151473042,4,19
 full,backend,p,inclusive,languages,log,Java,languages,0.2945582290742728,5,19
 full,backend,p,inclusive,languages,sqrt,SQL,languages,0.665247948618175,1,19
 full,backend,p,inclusive,languages,sqrt,Python,languages,0.5259286397165617,2,19
@@ -585,7 +585,7 @@ full,backend,p,inclusive,web,ratio,Symfony,web,1.315464862478423,3,21
 full,backend,p,inclusive,web,ratio,FastAPI,web,1.1532920035732224,4,21
 full,backend,p,inclusive,web,ratio,Ruby on Rails,web,1.097858791594064,5,21
 full,backend,p,inclusive,web,log,Spring Boot,web,0.26679424084090775,1,21
-full,backend,p,inclusive,web,log,React,web,0.19537233433746934,2,21
+full,backend,p,inclusive,web,log,React,web,0.19537233433746937,2,21
 full,backend,p,inclusive,web,log,Node.js,web,0.18893558701480592,3,21
 full,backend,p,inclusive,web,log,FastAPI,web,0.13480958318741634,4,21
 full,backend,p,inclusive,web,log,ASP.NET Core,web,0.12948911867849774,5,21
@@ -686,8 +686,8 @@ full,backend,p,excluded,databases,ratio,Elasticsearch,databases,1.46760138255036
 full,backend,p,excluded,databases,ratio,Dynamodb,databases,1.4425330248307922,5,15
 full,backend,p,excluded,databases,log,PostgreSQL,databases,0.49282122419657853,1,15
 full,backend,p,excluded,databases,log,Redis,databases,0.39262101876790334,2,15
-full,backend,p,excluded,databases,log,MySQL,databases,0.24712708919712603,3,15
-full,backend,p,excluded,databases,log,Elasticsearch,databases,0.20892124546093316,4,15
+full,backend,p,excluded,databases,log,MySQL,databases,0.247127089197126,3,15
+full,backend,p,excluded,databases,log,Elasticsearch,databases,0.20892124546093319,4,15
 full,backend,p,excluded,databases,log,SQLite,databases,0.17963374843289853,5,15
 full,backend,p,excluded,databases,sqrt,PostgreSQL,databases,0.6895475904281577,1,15
 full,backend,p,excluded,databases,sqrt,Redis,databases,0.5203820085168368,2,15
@@ -713,7 +713,7 @@ full,backend,p,excluded,web,log,Spring Boot,web,0.2922140529693952,1,21
 full,backend,p,excluded,web,log,React,web,0.1888461836972455,2,21
 full,backend,p,excluded,web,log,Node.js,web,0.1813199138678466,3,21
 full,backend,p,excluded,web,log,FastAPI,web,0.1375207740786215,4,21
-full,backend,p,excluded,web,log,ASP.NET Core,web,0.12868457125281316,5,21
+full,backend,p,excluded,web,log,ASP.NET Core,web,0.12868457125281318,5,21
 full,backend,p,excluded,web,sqrt,Spring Boot,web,0.3757177080571777,1,21
 full,backend,p,excluded,web,sqrt,React,web,0.2952892369249179,2,21
 full,backend,p,excluded,web,sqrt,Node.js,web,0.289550461722011,3,21
@@ -885,7 +885,7 @@ full,backend,f,excluded,all_categories,ratio,Kubernetes,cloud_tools,1.7293467047
 full,backend,f,excluded,all_categories,ratio,Redis,databases,1.5846556912154257,4,34
 full,backend,f,excluded,all_categories,ratio,FastAPI,web,1.4912473444841006,5,34
 full,backend,f,excluded,all_categories,log,PostgreSQL,databases,0.1394915110309979,1,34
-full,backend,f,excluded,all_categories,log,Redis,databases,0.1111376531291466,2,34
+full,backend,f,excluded,all_categories,log,Redis,databases,0.11113765312914659,2,34
 full,backend,f,excluded,all_categories,log,Spring Boot,web,0.10743856672871756,3,34
 full,backend,f,excluded,all_categories,log,SQL,languages,0.09320769618320104,4,34
 full,backend,f,excluded,all_categories,log,Docker,cloud_tools,0.0908602004819793,5,34
@@ -935,7 +935,7 @@ full,backend,f,excluded,databases,ratio,PostgreSQL,databases,1.1558390576634412,
 full,backend,f,excluded,databases,ratio,MongoDB,databases,0.974246113087035,4,8
 full,backend,f,excluded,databases,ratio,MySQL,databases,0.9075968648752644,5,8
 full,backend,f,excluded,databases,log,PostgreSQL,databases,0.1394915110309979,1,8
-full,backend,f,excluded,databases,log,Redis,databases,0.1111376531291466,2,8
+full,backend,f,excluded,databases,log,Redis,databases,0.11113765312914659,2,8
 full,backend,f,excluded,databases,log,MySQL,databases,0.06994505590526959,3,8
 full,backend,f,excluded,databases,log,Elasticsearch,databases,0.05913750322351588,4,8
 full,backend,f,excluded,databases,log,SQLite,databases,0.05084070665192208,5,8
@@ -985,7 +985,7 @@ full,backend,f,excluded,cloud_tools,ratio,Docker,cloud_tools,1.18903347506985,3,
 full,backend,f,excluded,cloud_tools,ratio,Homebrew,cloud_tools,1.1320687307193964,4,6
 full,backend,f,excluded,cloud_tools,ratio,Pip,cloud_tools,0.9213460771244445,5,6
 full,backend,f,excluded,cloud_tools,log,Docker,cloud_tools,0.0908602004819793,1,6
-full,backend,f,excluded,cloud_tools,log,Kubernetes,cloud_tools,0.06259792479375012,2,6
+full,backend,f,excluded,cloud_tools,log,Kubernetes,cloud_tools,0.06259792479375013,2,6
 full,backend,f,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.06144294033113867,3,6
 full,backend,f,excluded,cloud_tools,log,npm,cloud_tools,0.042833047548272433,4,6
 full,backend,f,excluded,cloud_tools,log,Pip,cloud_tools,0.03529499696596171,5,6
@@ -1009,7 +1009,7 @@ full,frontend,p,inclusive,all_categories,ratio,Webpack,cloud_tools,2.47120113717
 full,frontend,p,inclusive,all_categories,ratio,Vercel,cloud_tools,2.325737623510863,3,82
 full,frontend,p,inclusive,all_categories,ratio,Supabase,databases,2.316619820473298,4,82
 full,frontend,p,inclusive,all_categories,ratio,Vite,cloud_tools,2.2927812380460644,5,82
-full,frontend,p,inclusive,all_categories,log,JavaScript,languages,0.8089579651809554,1,82
+full,frontend,p,inclusive,all_categories,log,JavaScript,languages,0.8089579651809555,1,82
 full,frontend,p,inclusive,all_categories,log,TypeScript,languages,0.7868868522824496,2,82
 full,frontend,p,inclusive,all_categories,log,HTML/CSS,languages,0.7418218184994844,3,82
 full,frontend,p,inclusive,all_categories,log,Vite,cloud_tools,0.700047596366469,4,82
@@ -1034,7 +1034,7 @@ full,frontend,p,inclusive,languages,ratio,JavaScript,languages,1.395936841340337
 full,frontend,p,inclusive,languages,ratio,HTML/CSS,languages,1.377319311909404,3,18
 full,frontend,p,inclusive,languages,ratio,PHP,languages,0.9761055634807417,4,18
 full,frontend,p,inclusive,languages,ratio,Dart,languages,0.8748332242306367,5,18
-full,frontend,p,inclusive,languages,log,JavaScript,languages,0.8089579651809554,1,18
+full,frontend,p,inclusive,languages,log,JavaScript,languages,0.8089579651809555,1,18
 full,frontend,p,inclusive,languages,log,TypeScript,languages,0.7868868522824496,2,18
 full,frontend,p,inclusive,languages,log,HTML/CSS,languages,0.7418218184994844,3,18
 full,frontend,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.14120791106745836,4,18
@@ -1135,7 +1135,7 @@ full,frontend,p,excluded,all_categories,ratio,Vercel,cloud_tools,2.4567437906990
 full,frontend,p,excluded,all_categories,ratio,Supabase,databases,2.4205634905106637,4,82
 full,frontend,p,excluded,all_categories,ratio,Vite,cloud_tools,2.418544384614458,5,82
 full,frontend,p,excluded,all_categories,log,JavaScript,languages,0.8189805221629449,1,82
-full,frontend,p,excluded,all_categories,log,TypeScript,languages,0.8048604862046322,2,82
+full,frontend,p,excluded,all_categories,log,TypeScript,languages,0.804860486204632,2,82
 full,frontend,p,excluded,all_categories,log,HTML/CSS,languages,0.7506045577470811,3,82
 full,frontend,p,excluded,all_categories,log,Vite,cloud_tools,0.7220654348706167,4,82
 full,frontend,p,excluded,all_categories,log,npm,cloud_tools,0.699349744597247,5,82
@@ -1160,7 +1160,7 @@ full,frontend,p,excluded,languages,ratio,HTML/CSS,languages,1.4018184465584387,3
 full,frontend,p,excluded,languages,ratio,PHP,languages,0.9750264598960011,4,18
 full,frontend,p,excluded,languages,ratio,Dart,languages,0.8697906333745863,5,18
 full,frontend,p,excluded,languages,log,JavaScript,languages,0.8189805221629449,1,18
-full,frontend,p,excluded,languages,log,TypeScript,languages,0.8048604862046322,2,18
+full,frontend,p,excluded,languages,log,TypeScript,languages,0.804860486204632,2,18
 full,frontend,p,excluded,languages,log,HTML/CSS,languages,0.7506045577470811,3,18
 full,frontend,p,excluded,languages,log,Bash/Shell (all shells),languages,0.1391944709782149,4,18
 full,frontend,p,excluded,languages,log,PHP,languages,0.12572802074241846,5,18
@@ -1287,7 +1287,7 @@ full,frontend,f,inclusive,languages,ratio,SQL,languages,0.6603324621476604,5,6
 full,frontend,f,inclusive,languages,log,JavaScript,languages,0.20114446274667938,1,6
 full,frontend,f,inclusive,languages,log,TypeScript,languages,0.1936882647004096,2,6
 full,frontend,f,inclusive,languages,log,HTML/CSS,languages,0.1845577762427676,3,6
-full,frontend,f,inclusive,languages,log,Bash/Shell (all shells),languages,0.03632875427827232,4,6
+full,frontend,f,inclusive,languages,log,Bash/Shell (all shells),languages,0.03632875427827233,4,6
 full,frontend,f,inclusive,languages,log,SQL,languages,0.03205985571674917,5,6
 full,frontend,f,inclusive,languages,sqrt,JavaScript,languages,0.26199232739535183,1,6
 full,frontend,f,inclusive,languages,sqrt,TypeScript,languages,0.24615907602506296,2,6
@@ -1386,7 +1386,7 @@ full,frontend,f,excluded,all_categories,ratio,pnpm,cloud_tools,2.518077995417980
 full,frontend,f,excluded,all_categories,ratio,TypeScript,languages,2.3950327284569743,5,30
 full,frontend,f,excluded,all_categories,log,JavaScript,languages,0.2047983271943056,1,30
 full,frontend,f,excluded,all_categories,log,TypeScript,languages,0.19900686795658648,2,30
-full,frontend,f,excluded,all_categories,log,HTML/CSS,languages,0.1878200397177862,3,30
+full,frontend,f,excluded,all_categories,log,HTML/CSS,languages,0.18782003971778616,3,30
 full,frontend,f,excluded,all_categories,log,React,web,0.18204703925675447,4,30
 full,frontend,f,excluded,all_categories,log,MySQL,databases,0.14209586789936687,5,30
 full,frontend,f,excluded,all_categories,sqrt,JavaScript,languages,0.26581502723319295,1,30
@@ -1411,7 +1411,7 @@ full,frontend,f,excluded,languages,ratio,Bash/Shell (all shells),languages,0.780
 full,frontend,f,excluded,languages,ratio,SQL,languages,0.6524804945748603,5,6
 full,frontend,f,excluded,languages,log,JavaScript,languages,0.2047983271943056,1,6
 full,frontend,f,excluded,languages,log,TypeScript,languages,0.19900686795658648,2,6
-full,frontend,f,excluded,languages,log,HTML/CSS,languages,0.1878200397177862,3,6
+full,frontend,f,excluded,languages,log,HTML/CSS,languages,0.18782003971778616,3,6
 full,frontend,f,excluded,languages,log,Bash/Shell (all shells),languages,0.03612109327863319,4,6
 full,frontend,f,excluded,languages,log,SQL,languages,0.031760111580992824,5,6
 full,frontend,f,excluded,languages,sqrt,JavaScript,languages,0.26581502723319295,1,6
@@ -1537,7 +1537,7 @@ full,desktop,p,inclusive,languages,ratio,C#,languages,1.677185487671756,5,23
 full,desktop,p,inclusive,languages,log,C#,languages,0.46162975417046775,1,23
 full,desktop,p,inclusive,languages,log,C++,languages,0.4487989121655217,2,23
 full,desktop,p,inclusive,languages,log,SQL,languages,0.3808717852082782,3,23
-full,desktop,p,inclusive,languages,log,Python,languages,0.29484100172114247,4,23
+full,desktop,p,inclusive,languages,log,Python,languages,0.2948410017211425,4,23
 full,desktop,p,inclusive,languages,log,HTML/CSS,languages,0.2842744354419872,5,23
 full,desktop,p,inclusive,languages,sqrt,C#,languages,0.6070874748710587,1,23
 full,desktop,p,inclusive,languages,sqrt,C++,languages,0.5837264848237717,2,23
@@ -1663,7 +1663,7 @@ full,desktop,p,excluded,languages,log,C#,languages,0.47167162553575315,1,23
 full,desktop,p,excluded,languages,log,C++,languages,0.4605126329765742,2,23
 full,desktop,p,excluded,languages,log,SQL,languages,0.380341534417531,3,23
 full,desktop,p,excluded,languages,log,Python,languages,0.29305672739765654,4,23
-full,desktop,p,excluded,languages,log,HTML/CSS,languages,0.28202868098099376,5,23
+full,desktop,p,excluded,languages,log,HTML/CSS,languages,0.2820286809809937,5,23
 full,desktop,p,excluded,languages,sqrt,C#,languages,0.6174897332198707,1,23
 full,desktop,p,excluded,languages,sqrt,C++,languages,0.5960145819547157,2,23
 full,desktop,p,excluded,languages,sqrt,SQL,languages,0.5538598939144183,3,23
@@ -1686,7 +1686,7 @@ full,desktop,p,excluded,databases,ratio,SQLite,databases,1.1531214497601616,4,11
 full,desktop,p,excluded,databases,ratio,H2,databases,0.915859624600639,5,11
 full,desktop,p,excluded,databases,log,Microsoft SQL Server,databases,0.5169875644193106,1,11
 full,desktop,p,excluded,databases,log,SQLite,databases,0.33693667591075943,2,11
-full,desktop,p,excluded,databases,log,PostgreSQL,databases,0.22936854535231793,3,11
+full,desktop,p,excluded,databases,log,PostgreSQL,databases,0.229368545352318,3,11
 full,desktop,p,excluded,databases,log,MySQL,databases,0.18540426057825304,4,11
 full,desktop,p,excluded,databases,log,Oracle,databases,0.16194069930205449,5,11
 full,desktop,p,excluded,databases,sqrt,Microsoft SQL Server,databases,0.6773111752531444,1,11
@@ -1709,9 +1709,9 @@ full,desktop,p,excluded,web,ratio,ASP.NET,web,1.8778581599228672,2,19
 full,desktop,p,excluded,web,ratio,ASP.NET Core,web,1.7606530486945784,3,19
 full,desktop,p,excluded,web,ratio,Axum,web,1.534520084700231,4,19
 full,desktop,p,excluded,web,ratio,jQuery,web,1.0766993354777639,5,19
-full,desktop,p,excluded,web,log,ASP.NET Core,web,0.3533724020270482,1,19
+full,desktop,p,excluded,web,log,ASP.NET Core,web,0.3533724020270483,1,19
 full,desktop,p,excluded,web,log,ASP.NET,web,0.28152490009513387,2,19
-full,desktop,p,excluded,web,log,Node.js,web,0.22997080186721428,3,19
+full,desktop,p,excluded,web,log,Node.js,web,0.22997080186721433,3,19
 full,desktop,p,excluded,web,log,Blazor,web,0.20934479071592238,4,19
 full,desktop,p,excluded,web,log,jQuery,web,0.18912139915541254,5,19
 full,desktop,p,excluded,web,sqrt,ASP.NET Core,web,0.46174647942687047,1,19
@@ -1737,7 +1737,7 @@ full,desktop,p,excluded,cloud_tools,ratio,Microsoft Azure,cloud_tools,1.24648518
 full,desktop,p,excluded,cloud_tools,log,MSBuild,cloud_tools,0.4654501980717103,1,31
 full,desktop,p,excluded,cloud_tools,log,NuGet,cloud_tools,0.4152609321715825,2,31
 full,desktop,p,excluded,cloud_tools,log,Docker,cloud_tools,0.33341040540513284,3,31
-full,desktop,p,excluded,cloud_tools,log,Microsoft Azure,cloud_tools,0.26565651660717454,4,31
+full,desktop,p,excluded,cloud_tools,log,Microsoft Azure,cloud_tools,0.2656565166071745,4,31
 full,desktop,p,excluded,cloud_tools,log,npm,cloud_tools,0.21332136556959239,5,31
 full,desktop,p,excluded,cloud_tools,sqrt,MSBuild,cloud_tools,0.580371714669075,1,31
 full,desktop,p,excluded,cloud_tools,sqrt,NuGet,cloud_tools,0.5336124068594321,2,31
@@ -1784,7 +1784,7 @@ full,desktop,f,inclusive,languages,ratio,C#,languages,1.7705266145989815,2,11
 full,desktop,f,inclusive,languages,ratio,PowerShell,languages,1.456095727347362,3,11
 full,desktop,f,inclusive,languages,ratio,C,languages,1.4493532233595536,4,11
 full,desktop,f,inclusive,languages,ratio,SQL,languages,1.0146534809552556,5,11
-full,desktop,f,inclusive,languages,log,C#,languages,0.08207801940469729,1,11
+full,desktop,f,inclusive,languages,log,C#,languages,0.0820780194046973,1,11
 full,desktop,f,inclusive,languages,log,C++,languages,0.0797349484262829,2,11
 full,desktop,f,inclusive,languages,log,SQL,languages,0.06805637566869124,3,11
 full,desktop,f,inclusive,languages,log,Python,languages,0.052746783499391485,4,11
@@ -1862,7 +1862,7 @@ full,desktop,f,inclusive,cloud_tools,ratio,Docker,cloud_tools,1.0551880465635204
 full,desktop,f,inclusive,cloud_tools,log,MSBuild,cloud_tools,0.095827013605304,1,8
 full,desktop,f,inclusive,cloud_tools,log,NuGet,cloud_tools,0.08872783177611071,2,8
 full,desktop,f,inclusive,cloud_tools,log,Docker,cloud_tools,0.07645132393801811,3,8
-full,desktop,f,inclusive,cloud_tools,log,Microsoft Azure,cloud_tools,0.058979948345813146,4,8
+full,desktop,f,inclusive,cloud_tools,log,Microsoft Azure,cloud_tools,0.05897994834581314,4,8
 full,desktop,f,inclusive,cloud_tools,log,npm,cloud_tools,0.04932272332628702,5,8
 full,desktop,f,inclusive,cloud_tools,sqrt,MSBuild,cloud_tools,0.1190789980843034,1,8
 full,desktop,f,inclusive,cloud_tools,sqrt,NuGet,cloud_tools,0.11171545765413844,2,8
@@ -1885,7 +1885,7 @@ full,desktop,f,excluded,all_categories,ratio,NuGet,cloud_tools,2.717998503242973
 full,desktop,f,excluded,all_categories,ratio,ASP.NET,web,2.2526083510511152,4,35
 full,desktop,f,excluded,all_categories,ratio,Microsoft SQL Server,databases,2.171673284174702,5,35
 full,desktop,f,excluded,all_categories,log,Microsoft SQL Server,databases,0.21058194031587044,1,35
-full,desktop,f,excluded,all_categories,log,SQLite,databases,0.13937759773857736,2,35
+full,desktop,f,excluded,all_categories,log,SQLite,databases,0.13937759773857733,2,35
 full,desktop,f,excluded,all_categories,log,ASP.NET Core,web,0.12454248453301257,3,35
 full,desktop,f,excluded,all_categories,log,MSBuild,cloud_tools,0.10009863330080332,4,35
 full,desktop,f,excluded,all_categories,log,ASP.NET,web,0.09902769731878415,5,35
@@ -1912,7 +1912,7 @@ full,desktop,f,excluded,languages,ratio,SQL,languages,1.0153469906491641,5,11
 full,desktop,f,excluded,languages,log,C#,languages,0.08397309982315099,1,11
 full,desktop,f,excluded,languages,log,C++,languages,0.08191410541707717,2,11
 full,desktop,f,excluded,languages,log,SQL,languages,0.06808981602111965,3,11
-full,desktop,f,excluded,languages,log,Python,languages,0.05253230527063674,4,11
+full,desktop,f,excluded,languages,log,Python,languages,0.05253230527063672,4,11
 full,desktop,f,excluded,languages,log,HTML/CSS,languages,0.05058255312944711,5,11
 full,desktop,f,excluded,languages,sqrt,C#,languages,0.10915169212482982,1,11
 full,desktop,f,excluded,languages,sqrt,C++,languages,0.10535559807966179,2,11
@@ -1935,7 +1935,7 @@ full,desktop,f,excluded,databases,ratio,SQLite,databases,1.45131267664608,3,7
 full,desktop,f,excluded,databases,ratio,MySQL,databases,0.973774705583599,4,7
 full,desktop,f,excluded,databases,ratio,MariaDB,databases,0.9685474292992754,5,7
 full,desktop,f,excluded,databases,log,Microsoft SQL Server,databases,0.21058194031587044,1,7
-full,desktop,f,excluded,databases,log,SQLite,databases,0.13937759773857736,2,7
+full,desktop,f,excluded,databases,log,SQLite,databases,0.13937759773857733,2,7
 full,desktop,f,excluded,databases,log,PostgreSQL,databases,0.09649627471277447,3,7
 full,desktop,f,excluded,databases,log,MySQL,databases,0.07783467540257448,4,7
 full,desktop,f,excluded,databases,log,Oracle,databases,0.06614500527035666,5,7
@@ -1987,7 +1987,7 @@ full,desktop,f,excluded,cloud_tools,ratio,Docker,cloud_tools,1.056896847010665,5
 full,desktop,f,excluded,cloud_tools,log,MSBuild,cloud_tools,0.10009863330080332,1,8
 full,desktop,f,excluded,cloud_tools,log,NuGet,cloud_tools,0.09113422006112298,2,8
 full,desktop,f,excluded,cloud_tools,log,Docker,cloud_tools,0.07653952834558228,3,8
-full,desktop,f,excluded,cloud_tools,log,Microsoft Azure,cloud_tools,0.05969166457302516,4,8
+full,desktop,f,excluded,cloud_tools,log,Microsoft Azure,cloud_tools,0.059691664573025154,4,8
 full,desktop,f,excluded,cloud_tools,log,npm,cloud_tools,0.04925116666923558,5,8
 full,desktop,f,excluded,cloud_tools,sqrt,MSBuild,cloud_tools,0.12444009474593262,1,8
 full,desktop,f,excluded,cloud_tools,sqrt,NuGet,cloud_tools,0.11441422245233886,2,8
@@ -2062,7 +2062,7 @@ full,mobile,p,inclusive,databases,ratio,BigQuery,databases,1.095819908109818,5,1
 full,mobile,p,inclusive,databases,log,SQLite,databases,0.6339182531238131,1,14
 full,mobile,p,inclusive,databases,log,Firebase Realtime Database,databases,0.4219610995062157,2,14
 full,mobile,p,inclusive,databases,log,Cloud Firestore,databases,0.40337898618355555,3,14
-full,mobile,p,inclusive,databases,log,MySQL,databases,0.2038295558673863,4,14
+full,mobile,p,inclusive,databases,log,MySQL,databases,0.20382955586738633,4,14
 full,mobile,p,inclusive,databases,log,PostgreSQL,databases,0.17031988485765737,5,14
 full,mobile,p,inclusive,databases,sqrt,SQLite,databases,0.8336039049782314,1,14
 full,mobile,p,inclusive,databases,sqrt,Firebase Realtime Database,databases,0.5257397133426613,2,14
@@ -2112,9 +2112,9 @@ full,mobile,p,inclusive,cloud_tools,ratio,Supabase,cloud_tools,1.880618573527011
 full,mobile,p,inclusive,cloud_tools,ratio,Google Cloud,cloud_tools,1.5132491929959662,5,33
 full,mobile,p,inclusive,cloud_tools,log,Firebase,cloud_tools,1.1518122634772827,1,33
 full,mobile,p,inclusive,cloud_tools,log,Gradle,cloud_tools,0.7193273034922985,2,33
-full,mobile,p,inclusive,cloud_tools,log,Homebrew,cloud_tools,0.5543542552959425,3,33
+full,mobile,p,inclusive,cloud_tools,log,Homebrew,cloud_tools,0.5543542552959426,3,33
 full,mobile,p,inclusive,cloud_tools,log,Google Cloud,cloud_tools,0.3457979726706342,4,33
-full,mobile,p,inclusive,cloud_tools,log,npm,cloud_tools,0.2595479744840301,5,33
+full,mobile,p,inclusive,cloud_tools,log,npm,cloud_tools,0.25954797448403016,5,33
 full,mobile,p,inclusive,cloud_tools,sqrt,Firebase,cloud_tools,1.4365823184221285,1,33
 full,mobile,p,inclusive,cloud_tools,sqrt,Gradle,cloud_tools,0.8954508180711837,2,33
 full,mobile,p,inclusive,cloud_tools,sqrt,Homebrew,cloud_tools,0.714928105566008,3,33
@@ -2139,7 +2139,7 @@ full,mobile,p,excluded,all_categories,log,Swift,languages,1.3908776139781842,1,8
 full,mobile,p,excluded,all_categories,log,Firebase,cloud_tools,1.204176836477361,2,87
 full,mobile,p,excluded,all_categories,log,Kotlin,languages,1.102688161318723,3,87
 full,mobile,p,excluded,all_categories,log,Gradle,cloud_tools,0.7409664476492936,4,87
-full,mobile,p,excluded,all_categories,log,SQLite,databases,0.6399613496901992,5,87
+full,mobile,p,excluded,all_categories,log,SQLite,databases,0.6399613496901994,5,87
 full,mobile,p,excluded,all_categories,sqrt,Swift,languages,1.9029971728020756,1,87
 full,mobile,p,excluded,all_categories,sqrt,Firebase,cloud_tools,1.507574035015767,2,87
 full,mobile,p,excluded,all_categories,sqrt,Kotlin,languages,1.3882545837523648,3,87
@@ -2185,7 +2185,7 @@ full,mobile,p,excluded,databases,ratio,Cloud Firestore,databases,4.5037127648134
 full,mobile,p,excluded,databases,ratio,Supabase,databases,2.1824895591162408,3,14
 full,mobile,p,excluded,databases,ratio,SQLite,databases,1.7033328288460414,4,14
 full,mobile,p,excluded,databases,ratio,BigQuery,databases,1.0981218878842278,5,14
-full,mobile,p,excluded,databases,log,SQLite,databases,0.6399613496901992,1,14
+full,mobile,p,excluded,databases,log,SQLite,databases,0.6399613496901994,1,14
 full,mobile,p,excluded,databases,log,Firebase Realtime Database,databases,0.4391310043210103,2,14
 full,mobile,p,excluded,databases,log,Cloud Firestore,databases,0.4177818469730709,3,14
 full,mobile,p,excluded,databases,log,MySQL,databases,0.20323127640762426,4,14
@@ -2211,7 +2211,7 @@ full,mobile,p,excluded,web,ratio,Nuxt.js,web,1.2297544409613375,2,20
 full,mobile,p,excluded,web,ratio,React,web,1.1593440422520829,3,20
 full,mobile,p,excluded,web,ratio,Next.js,web,1.1204542322772997,4,20
 full,mobile,p,excluded,web,ratio,Express,web,1.0486814086814087,5,20
-full,mobile,p,excluded,web,log,React,web,0.41017360528329333,1,20
+full,mobile,p,excluded,web,log,React,web,0.4101736052832934,1,20
 full,mobile,p,excluded,web,log,Node.js,web,0.3041209868035517,2,20
 full,mobile,p,excluded,web,log,Next.js,web,0.18031535604280252,3,20
 full,mobile,p,excluded,web,log,Express,web,0.15394366547552316,4,20
@@ -2440,7 +2440,7 @@ full,mobile,f,excluded,databases,ratio,MongoDB,databases,1.1003589458607577,5,8
 full,mobile,f,excluded,databases,log,SQLite,databases,0.23743407191054358,1,8
 full,mobile,f,excluded,databases,log,Firebase Realtime Database,databases,0.15832625079510862,2,8
 full,mobile,f,excluded,databases,log,Cloud Firestore,databases,0.15110710397636679,3,8
-full,mobile,f,excluded,databases,log,MySQL,databases,0.07693892353405103,4,8
+full,mobile,f,excluded,databases,log,MySQL,databases,0.07693892353405105,4,8
 full,mobile,f,excluded,databases,log,PostgreSQL,databases,0.06451801485077475,5,8
 full,mobile,f,excluded,databases,sqrt,SQLite,databases,0.3054033623351926,1,8
 full,mobile,f,excluded,databases,sqrt,Firebase Realtime Database,databases,0.1995304850455747,2,8
@@ -2492,7 +2492,7 @@ full,mobile,f,excluded,cloud_tools,log,Firebase,cloud_tools,0.2203909931778186,1
 full,mobile,f,excluded,cloud_tools,log,Gradle,cloud_tools,0.137118015437062,2,8
 full,mobile,f,excluded,cloud_tools,log,Homebrew,cloud_tools,0.10580025021318118,3,8
 full,mobile,f,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.06616008774933423,4,8
-full,mobile,f,excluded,cloud_tools,log,npm,cloud_tools,0.05010382249994493,5,8
+full,mobile,f,excluded,cloud_tools,log,npm,cloud_tools,0.050103822499944925,5,8
 full,mobile,f,excluded,cloud_tools,sqrt,Firebase,cloud_tools,0.2789573796121643,1,8
 full,mobile,f,excluded,cloud_tools,sqrt,Gradle,cloud_tools,0.17049224109853764,2,8
 full,mobile,f,excluded,cloud_tools,sqrt,Homebrew,cloud_tools,0.13381612276949734,3,8
@@ -2515,7 +2515,7 @@ full,ml_engineer,p,inclusive,all_categories,ratio,Poetry,cloud_tools,3.241100185
 full,ml_engineer,p,inclusive,all_categories,ratio,DuckDB,databases,3.0992533573382617,5,96
 full,ml_engineer,p,inclusive,all_categories,log,FastAPI,web,1.0205289192578628,1,96
 full,ml_engineer,p,inclusive,all_categories,log,Python,languages,0.9095771282213572,2,96
-full,ml_engineer,p,inclusive,all_categories,log,Pip,cloud_tools,0.7739743902247446,3,96
+full,ml_engineer,p,inclusive,all_categories,log,Pip,cloud_tools,0.7739743902247445,3,96
 full,ml_engineer,p,inclusive,all_categories,log,Docker,cloud_tools,0.6137816668478796,4,96
 full,ml_engineer,p,inclusive,all_categories,log,PostgreSQL,databases,0.47086850880748576,5,96
 full,ml_engineer,p,inclusive,all_categories,sqrt,FastAPI,web,1.2683433126409167,1,96
@@ -2539,10 +2539,10 @@ full,ml_engineer,p,inclusive,languages,ratio,Python,languages,1.6227915174760834
 full,ml_engineer,p,inclusive,languages,ratio,C++,languages,1.2377162488241789,4,20
 full,ml_engineer,p,inclusive,languages,ratio,Rust,languages,1.1097781195458707,5,20
 full,ml_engineer,p,inclusive,languages,log,Python,languages,0.9095771282213572,1,20
-full,ml_engineer,p,inclusive,languages,log,SQL,languages,0.3984947822790061,2,20
+full,ml_engineer,p,inclusive,languages,log,SQL,languages,0.39849478227900614,2,20
 full,ml_engineer,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.38111911100445245,3,20
 full,ml_engineer,p,inclusive,languages,log,JavaScript,languages,0.2753186271737849,4,20
-full,ml_engineer,p,inclusive,languages,log,HTML/CSS,languages,0.24836449710899255,5,20
+full,ml_engineer,p,inclusive,languages,log,HTML/CSS,languages,0.24836449710899253,5,20
 full,ml_engineer,p,inclusive,languages,sqrt,Python,languages,1.201672453148009,1,20
 full,ml_engineer,p,inclusive,languages,sqrt,SQL,languages,0.57662246710438,2,20
 full,ml_engineer,p,inclusive,languages,sqrt,Bash/Shell (all shells),languages,0.5418550187849333,3,20
@@ -2565,7 +2565,7 @@ full,ml_engineer,p,inclusive,databases,ratio,BigQuery,databases,2.64204292996615
 full,ml_engineer,p,inclusive,databases,ratio,Amazon Redshift,databases,1.9583575676419003,5,22
 full,ml_engineer,p,inclusive,databases,log,PostgreSQL,databases,0.47086850880748576,1,22
 full,ml_engineer,p,inclusive,databases,log,SQLite,databases,0.29528673453849924,2,22
-full,ml_engineer,p,inclusive,databases,log,MySQL,databases,0.26652787020365765,3,22
+full,ml_engineer,p,inclusive,databases,log,MySQL,databases,0.2665278702036577,3,22
 full,ml_engineer,p,inclusive,databases,log,MongoDB,databases,0.2437674218409695,4,22
 full,ml_engineer,p,inclusive,databases,log,BigQuery,databases,0.2278866809839881,5,22
 full,ml_engineer,p,inclusive,databases,sqrt,PostgreSQL,databases,0.6644631126640627,1,22
@@ -2613,7 +2613,7 @@ full,ml_engineer,p,inclusive,cloud_tools,ratio,Pip,cloud_tools,1.811645754723139
 full,ml_engineer,p,inclusive,cloud_tools,ratio,Google Cloud,cloud_tools,1.4991474194095913,3,36
 full,ml_engineer,p,inclusive,cloud_tools,ratio,Netlify,cloud_tools,1.3737481869033223,4,36
 full,ml_engineer,p,inclusive,cloud_tools,ratio,Supabase,cloud_tools,1.2989171822941457,5,36
-full,ml_engineer,p,inclusive,cloud_tools,log,Pip,cloud_tools,0.7739743902247446,1,36
+full,ml_engineer,p,inclusive,cloud_tools,log,Pip,cloud_tools,0.7739743902247445,1,36
 full,ml_engineer,p,inclusive,cloud_tools,log,Docker,cloud_tools,0.6137816668478796,2,36
 full,ml_engineer,p,inclusive,cloud_tools,log,Poetry,cloud_tools,0.42739520055631985,3,36
 full,ml_engineer,p,inclusive,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.4259068999184409,4,36
@@ -2666,7 +2666,7 @@ full,ml_engineer,p,excluded,languages,ratio,Rust,languages,1.1115011474381196,5,
 full,ml_engineer,p,excluded,languages,log,Python,languages,0.914741409988811,1,20
 full,ml_engineer,p,excluded,languages,log,SQL,languages,0.39844059944709487,2,20
 full,ml_engineer,p,excluded,languages,log,Bash/Shell (all shells),languages,0.3813872944945207,3,20
-full,ml_engineer,p,excluded,languages,log,JavaScript,languages,0.27456164238611763,4,20
+full,ml_engineer,p,excluded,languages,log,JavaScript,languages,0.2745616423861176,4,20
 full,ml_engineer,p,excluded,languages,log,HTML/CSS,languages,0.24763532092651128,5,20
 full,ml_engineer,p,excluded,languages,sqrt,Python,languages,1.2069915947905734,1,20
 full,ml_engineer,p,excluded,languages,sqrt,SQL,languages,0.5765682830391577,2,20
@@ -2717,7 +2717,7 @@ full,ml_engineer,p,excluded,web,log,FastAPI,web,1.0406983765795972,1,18
 full,ml_engineer,p,excluded,web,log,Flask,web,0.4010211948804571,2,18
 full,ml_engineer,p,excluded,web,log,React,web,0.299527644084759,3,18
 full,ml_engineer,p,excluded,web,log,Node.js,web,0.24705037495566304,4,18
-full,ml_engineer,p,excluded,web,log,Django,web,0.23158166776835984,5,18
+full,ml_engineer,p,excluded,web,log,Django,web,0.23158166776835978,5,18
 full,ml_engineer,p,excluded,web,sqrt,FastAPI,web,1.293912739166607,1,18
 full,ml_engineer,p,excluded,web,sqrt,Flask,web,0.5093474306386523,2,18
 full,ml_engineer,p,excluded,web,sqrt,React,web,0.4357869778945111,3,18
@@ -2764,7 +2764,7 @@ full,ml_engineer,f,inclusive,all_categories,ratio,BigQuery,databases,2.374773468
 full,ml_engineer,f,inclusive,all_categories,ratio,Flask,web,2.339401056958309,4,31
 full,ml_engineer,f,inclusive,all_categories,ratio,Pip,cloud_tools,1.8625397291086012,5,31
 full,ml_engineer,f,inclusive,all_categories,log,FastAPI,web,0.2829026127471345,1,31
-full,ml_engineer,f,inclusive,all_categories,log,Python,languages,0.16657437428562313,2,31
+full,ml_engineer,f,inclusive,all_categories,log,Python,languages,0.1665743742856231,2,31
 full,ml_engineer,f,inclusive,all_categories,log,Pip,cloud_tools,0.11341962477877277,3,31
 full,ml_engineer,f,inclusive,all_categories,log,PostgreSQL,databases,0.11123995089292503,4,31
 full,ml_engineer,f,inclusive,all_categories,log,Flask,web,0.11045418015060562,5,31
@@ -2788,7 +2788,7 @@ full,ml_engineer,f,inclusive,languages,ratio,C++,languages,1.3302466893326519,2,
 full,ml_engineer,f,inclusive,languages,ratio,Bash/Shell (all shells),languages,1.1500865221336414,3,8
 full,ml_engineer,f,inclusive,languages,ratio,SQL,languages,1.0604530913652215,4,8
 full,ml_engineer,f,inclusive,languages,ratio,Java,languages,0.8742932099579179,5,8
-full,ml_engineer,f,inclusive,languages,log,Python,languages,0.16657437428562313,1,8
+full,ml_engineer,f,inclusive,languages,log,Python,languages,0.1665743742856231,1,8
 full,ml_engineer,f,inclusive,languages,log,SQL,languages,0.07341096069242942,2,8
 full,ml_engineer,f,inclusive,languages,log,Bash/Shell (all shells),languages,0.07014373956612657,3,8
 full,ml_engineer,f,inclusive,languages,log,JavaScript,languages,0.05087921944571346,4,8
@@ -2815,7 +2815,7 @@ full,ml_engineer,f,inclusive,databases,ratio,PostgreSQL,databases,0.997163460757
 full,ml_engineer,f,inclusive,databases,ratio,SQLite,databases,0.9556324267048308,5,8
 full,ml_engineer,f,inclusive,databases,log,PostgreSQL,databases,0.11123995089292503,1,8
 full,ml_engineer,f,inclusive,databases,log,SQLite,databases,0.06970900118733697,2,8
-full,ml_engineer,f,inclusive,databases,log,MySQL,databases,0.06280919502983487,3,8
+full,ml_engineer,f,inclusive,databases,log,MySQL,databases,0.06280919502983486,3,8
 full,ml_engineer,f,inclusive,databases,log,MongoDB,databases,0.05769607351575403,4,8
 full,ml_engineer,f,inclusive,databases,log,BigQuery,databases,0.054666436030168256,5,8
 full,ml_engineer,f,inclusive,databases,sqrt,PostgreSQL,databases,0.16058636630201284,1,8
@@ -2889,7 +2889,7 @@ full,ml_engineer,f,excluded,all_categories,ratio,BigQuery,databases,2.4283904716
 full,ml_engineer,f,excluded,all_categories,ratio,Flask,web,2.3782477341389727,4,31
 full,ml_engineer,f,excluded,all_categories,ratio,Pip,cloud_tools,1.887869471641208,5,31
 full,ml_engineer,f,excluded,all_categories,log,FastAPI,web,0.2884955189366532,1,31
-full,ml_engineer,f,excluded,all_categories,log,Python,languages,0.1676056240869221,2,31
+full,ml_engineer,f,excluded,all_categories,log,Python,languages,0.16760562408692212,2,31
 full,ml_engineer,f,excluded,all_categories,log,Pip,cloud_tools,0.11436969858136685,3,31
 full,ml_engineer,f,excluded,all_categories,log,Flask,web,0.11151363235561668,4,31
 full,ml_engineer,f,excluded,all_categories,log,PostgreSQL,databases,0.11123629321836855,5,31
@@ -2913,7 +2913,7 @@ full,ml_engineer,f,excluded,languages,ratio,C++,languages,1.3360381280118132,2,8
 full,ml_engineer,f,excluded,languages,ratio,Bash/Shell (all shells),languages,1.1523566888840913,3,8
 full,ml_engineer,f,excluded,languages,ratio,SQL,languages,1.0612952305277343,4,8
 full,ml_engineer,f,excluded,languages,ratio,Java,languages,0.8728529894926714,5,8
-full,ml_engineer,f,excluded,languages,log,Python,languages,0.1676056240869221,1,8
+full,ml_engineer,f,excluded,languages,log,Python,languages,0.16760562408692212,1,8
 full,ml_engineer,f,excluded,languages,log,SQL,languages,0.07345245605041334,2,8
 full,ml_engineer,f,excluded,languages,log,Bash/Shell (all shells),languages,0.07024043629486086,3,8
 full,ml_engineer,f,excluded,languages,log,JavaScript,languages,0.0507789934659778,4,8
@@ -2940,7 +2940,7 @@ full,ml_engineer,f,excluded,databases,ratio,PostgreSQL,databases,0.9971180364579
 full,ml_engineer,f,excluded,databases,ratio,SQLite,databases,0.9549519706584386,5,8
 full,ml_engineer,f,excluded,databases,log,PostgreSQL,databases,0.11123629321836855,1,8
 full,ml_engineer,f,excluded,databases,log,SQLite,databases,0.06967283188428094,2,8
-full,ml_engineer,f,excluded,databases,log,MySQL,databases,0.06270493045469612,3,8
+full,ml_engineer,f,excluded,databases,log,MySQL,databases,0.0627049304546961,3,8
 full,ml_engineer,f,excluded,databases,log,MongoDB,databases,0.05776826723984702,4,8
 full,ml_engineer,f,excluded,databases,log,BigQuery,databases,0.05537487194650087,5,8
 full,ml_engineer,f,excluded,databases,sqrt,PostgreSQL,databases,0.16058270862370774,1,8
@@ -3014,7 +3014,7 @@ full,embedded,p,inclusive,all_categories,ratio,C,languages,3.624404295107679,3,8
 full,embedded,p,inclusive,all_categories,ratio,C++,languages,3.0903952533165504,4,83
 full,embedded,p,inclusive,all_categories,ratio,InfluxDB,databases,2.9312611968617897,5,83
 full,embedded,p,inclusive,all_categories,log,C,languages,1.224445261040217,1,83
-full,embedded,p,inclusive,all_categories,log,C++,languages,1.0288322461436836,2,83
+full,embedded,p,inclusive,all_categories,log,C++,languages,1.0288322461436838,2,83
 full,embedded,p,inclusive,all_categories,log,Make,cloud_tools,0.7468898105422117,3,83
 full,embedded,p,inclusive,all_categories,log,Ninja,cloud_tools,0.7375606147275785,4,83
 full,embedded,p,inclusive,all_categories,log,Python,languages,0.6680917771475977,5,83
@@ -3039,7 +3039,7 @@ full,embedded,p,inclusive,languages,ratio,C++,languages,3.0903952533165504,3,21
 full,embedded,p,inclusive,languages,ratio,MicroPython,languages,2.6699315867082745,4,21
 full,embedded,p,inclusive,languages,ratio,MATLAB,languages,2.6046803982517743,5,21
 full,embedded,p,inclusive,languages,log,C,languages,1.224445261040217,1,21
-full,embedded,p,inclusive,languages,log,C++,languages,1.0288322461436836,2,21
+full,embedded,p,inclusive,languages,log,C++,languages,1.0288322461436838,2,21
 full,embedded,p,inclusive,languages,log,Python,languages,0.6680917771475977,3,21
 full,embedded,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.5769468952555687,4,21
 full,embedded,p,inclusive,languages,log,Assembly,languages,0.4675575655784,5,21
@@ -3090,7 +3090,7 @@ full,embedded,p,inclusive,web,ratio,Django,web,1.110555216595485,4,19
 full,embedded,p,inclusive,web,ratio,Vue.js,web,1.1090384867415142,5,19
 full,embedded,p,inclusive,web,log,Node.js,web,0.3015494314211582,1,19
 full,embedded,p,inclusive,web,log,Flask,web,0.27838600515218587,2,19
-full,embedded,p,inclusive,web,log,React,web,0.18507767677766063,3,19
+full,embedded,p,inclusive,web,log,React,web,0.1850776767776606,3,19
 full,embedded,p,inclusive,web,log,Vue.js,web,0.1498117574146123,4,19
 full,embedded,p,inclusive,web,log,Django,web,0.10751568125242524,5,19
 full,embedded,p,inclusive,web,sqrt,Node.js,web,0.4433473042048131,1,19
@@ -3138,7 +3138,7 @@ full,embedded,p,excluded,all_categories,ratio,Assembly,languages,4.4988892133424
 full,embedded,p,excluded,all_categories,ratio,C,languages,3.951346018013416,3,83
 full,embedded,p,excluded,all_categories,ratio,C++,languages,3.308440317361225,4,83
 full,embedded,p,excluded,all_categories,ratio,InfluxDB,databases,3.012775468157904,5,83
-full,embedded,p,excluded,all_categories,log,C,languages,1.2790665536510275,1,83
+full,embedded,p,excluded,all_categories,log,C,languages,1.2790665536510273,1,83
 full,embedded,p,excluded,all_categories,log,C++,languages,1.0667636426173939,2,83
 full,embedded,p,excluded,all_categories,log,Ninja,cloud_tools,0.783140076629751,3,83
 full,embedded,p,excluded,all_categories,log,Make,cloud_tools,0.7622074960364816,4,83
@@ -3163,7 +3163,7 @@ full,embedded,p,excluded,languages,ratio,C,languages,3.951346018013416,2,21
 full,embedded,p,excluded,languages,ratio,C++,languages,3.308440317361225,3,21
 full,embedded,p,excluded,languages,ratio,MicroPython,languages,2.8183140620332567,4,21
 full,embedded,p,excluded,languages,ratio,MATLAB,languages,2.7434788793009126,5,21
-full,embedded,p,excluded,languages,log,C,languages,1.2790665536510275,1,21
+full,embedded,p,excluded,languages,log,C,languages,1.2790665536510273,1,21
 full,embedded,p,excluded,languages,log,C++,languages,1.0667636426173939,2,21
 full,embedded,p,excluded,languages,log,Python,languages,0.673048828526559,3,21
 full,embedded,p,excluded,languages,log,Bash/Shell (all shells),languages,0.5814650446455187,4,21
@@ -3242,7 +3242,7 @@ full,embedded,p,excluded,cloud_tools,log,Ninja,cloud_tools,0.783140076629751,1,3
 full,embedded,p,excluded,cloud_tools,log,Make,cloud_tools,0.7622074960364816,2,31
 full,embedded,p,excluded,cloud_tools,log,Pip,cloud_tools,0.5412817978878943,3,31
 full,embedded,p,excluded,cloud_tools,log,Docker,cloud_tools,0.5115944537913278,4,31
-full,embedded,p,excluded,cloud_tools,log,APT,cloud_tools,0.36072704541149725,5,31
+full,embedded,p,excluded,cloud_tools,log,APT,cloud_tools,0.3607270454114972,5,31
 full,embedded,p,excluded,cloud_tools,sqrt,Ninja,cloud_tools,1.006866559539516,1,31
 full,embedded,p,excluded,cloud_tools,sqrt,Make,cloud_tools,0.9589812290393889,2,31
 full,embedded,p,excluded,cloud_tools,sqrt,Docker,cloud_tools,0.7354231769247875,3,31
@@ -3263,7 +3263,7 @@ full,embedded,f,inclusive,all_categories,ratio,Assembly,languages,4.057644343679
 full,embedded,f,inclusive,all_categories,ratio,InfluxDB,databases,3.828441419619304,3,34
 full,embedded,f,inclusive,all_categories,ratio,C,languages,3.618509724731839,4,34
 full,embedded,f,inclusive,all_categories,ratio,Make,cloud_tools,3.0862205157168634,5,34
-full,embedded,f,inclusive,all_categories,log,SQLite,databases,0.2058534556624681,1,34
+full,embedded,f,inclusive,all_categories,log,SQLite,databases,0.20585345566246807,1,34
 full,embedded,f,inclusive,all_categories,log,C,languages,0.19880406110002505,2,34
 full,embedded,f,inclusive,all_categories,log,C++,languages,0.1670371583631377,3,34
 full,embedded,f,inclusive,all_categories,log,Make,cloud_tools,0.14256612384747186,4,34
@@ -3313,7 +3313,7 @@ full,embedded,f,inclusive,databases,ratio,SQLite,databases,1.8235096054680195,2,
 full,embedded,f,inclusive,databases,ratio,MariaDB,databases,1.3707454023871177,3,8
 full,embedded,f,inclusive,databases,ratio,MySQL,databases,1.0810414398772354,4,8
 full,embedded,f,inclusive,databases,ratio,PostgreSQL,databases,1.0540542824327102,5,8
-full,embedded,f,inclusive,databases,log,SQLite,databases,0.2058534556624681,1,8
+full,embedded,f,inclusive,databases,log,SQLite,databases,0.20585345566246807,1,8
 full,embedded,f,inclusive,databases,log,PostgreSQL,databases,0.12236108844688802,2,8
 full,embedded,f,inclusive,databases,log,MySQL,databases,0.09305045513068236,3,8
 full,embedded,f,inclusive,databases,log,MariaDB,databases,0.07699095049859447,4,8
@@ -3340,7 +3340,7 @@ full,embedded,f,inclusive,web,ratio,Node.js,web,1.2256927696927697,4,11
 full,embedded,f,inclusive,web,ratio,FastAPI,web,1.2246605783866058,5,11
 full,embedded,f,inclusive,web,log,Node.js,web,0.13014443115636404,1,11
 full,embedded,f,inclusive,web,log,Flask,web,0.11634065249239413,2,11
-full,embedded,f,inclusive,web,log,React,web,0.08070974555315695,3,11
+full,embedded,f,inclusive,web,log,React,web,0.08070974555315694,3,11
 full,embedded,f,inclusive,web,log,Vue.js,web,0.06409529539178664,4,11
 full,embedded,f,inclusive,web,log,Django,web,0.04599641743453374,5,11
 full,embedded,f,inclusive,web,sqrt,Node.js,web,0.18008990931868663,1,11
@@ -3391,7 +3391,7 @@ full,embedded,f,excluded,all_categories,ratio,C++,languages,3.302889974788829,5,
 full,embedded,f,excluded,all_categories,log,C,languages,0.20767156157989433,1,34
 full,embedded,f,excluded,all_categories,log,SQLite,databases,0.20698791561709737,2,34
 full,embedded,f,excluded,all_categories,log,C++,languages,0.17319386051132551,3,34
-full,embedded,f,excluded,all_categories,log,Make,cloud_tools,0.1456457084709902,4,34
+full,embedded,f,excluded,all_categories,log,Make,cloud_tools,0.14564570847099023,4,34
 full,embedded,f,excluded,all_categories,log,Ninja,cloud_tools,0.14508930579008386,5,34
 full,embedded,f,excluded,all_categories,sqrt,SQLite,databases,0.2689944163858132,1,34
 full,embedded,f,excluded,all_categories,sqrt,C,languages,0.2580603564841514,2,34
@@ -3442,7 +3442,7 @@ full,embedded,f,excluded,databases,log,SQLite,databases,0.20698791561709737,1,8
 full,embedded,f,excluded,databases,log,PostgreSQL,databases,0.12241152260779535,2,8
 full,embedded,f,excluded,databases,log,MySQL,databases,0.09310763916250095,3,8
 full,embedded,f,excluded,databases,log,MariaDB,databases,0.07719594125286618,4,8
-full,embedded,f,excluded,databases,log,InfluxDB,databases,0.0654343809132261,5,8
+full,embedded,f,excluded,databases,log,InfluxDB,databases,0.06543438091322612,5,8
 full,embedded,f,excluded,databases,sqrt,SQLite,databases,0.2689944163858132,1,8
 full,embedded,f,excluded,databases,sqrt,PostgreSQL,databases,0.17457382661844267,2,8
 full,embedded,f,excluded,databases,sqrt,MySQL,databases,0.1320692978563947,3,8
@@ -3465,7 +3465,7 @@ full,embedded,f,excluded,web,ratio,Node.js,web,1.2281034261366952,4,11
 full,embedded,f,excluded,web,ratio,FastAPI,web,1.2270581674838958,5,11
 full,embedded,f,excluded,web,log,Node.js,web,0.130320520707508,1,11
 full,embedded,f,excluded,web,log,Flask,web,0.11717296965324324,2,11
-full,embedded,f,excluded,web,log,React,web,0.0806965832539619,3,11
+full,embedded,f,excluded,web,log,React,web,0.08069658325396188,3,11
 full,embedded,f,excluded,web,log,Vue.js,web,0.06427057706001263,4,11
 full,embedded,f,excluded,web,log,Django,web,0.046122694450900344,5,11
 full,embedded,f,excluded,web,sqrt,Node.js,web,0.1802669200916294,1,11
@@ -3488,7 +3488,7 @@ full,embedded,f,excluded,cloud_tools,ratio,Make,cloud_tools,3.212374947798286,2,
 full,embedded,f,excluded,cloud_tools,ratio,APT,cloud_tools,2.294763587980218,3,8
 full,embedded,f,excluded,cloud_tools,ratio,Cargo,cloud_tools,2.216084630737046,4,8
 full,embedded,f,excluded,cloud_tools,ratio,Pip,cloud_tools,1.7968853897347201,5,8
-full,embedded,f,excluded,cloud_tools,log,Make,cloud_tools,0.1456457084709902,1,8
+full,embedded,f,excluded,cloud_tools,log,Make,cloud_tools,0.14564570847099023,1,8
 full,embedded,f,excluded,cloud_tools,log,Ninja,cloud_tools,0.14508930579008386,2,8
 full,embedded,f,excluded,cloud_tools,log,Pip,cloud_tools,0.10545486446221061,3,8
 full,embedded,f,excluded,cloud_tools,log,Docker,cloud_tools,0.10090769202588339,4,8
@@ -3592,7 +3592,7 @@ complete,fullstack,p,inclusive,web,log,Node.js,web,0.4449527944442093,1,24
 complete,fullstack,p,inclusive,web,log,React,web,0.4327810102205978,2,24
 complete,fullstack,p,inclusive,web,log,jQuery,web,0.24212024239740104,3,24
 complete,fullstack,p,inclusive,web,log,Next.js,web,0.21390845615325926,4,24
-complete,fullstack,p,inclusive,web,log,Express,web,0.20826384420092284,5,24
+complete,fullstack,p,inclusive,web,log,Express,web,0.2082638442009228,5,24
 complete,fullstack,p,inclusive,web,sqrt,Node.js,web,0.6258311530606246,1,24
 complete,fullstack,p,inclusive,web,sqrt,React,web,0.6041391716469842,2,24
 complete,fullstack,p,inclusive,web,sqrt,jQuery,web,0.3342227030025018,3,24
@@ -3616,7 +3616,7 @@ complete,fullstack,p,inclusive,cloud_tools,ratio,Yarn,cloud_tools,1.179707822210
 complete,fullstack,p,inclusive,cloud_tools,log,npm,cloud_tools,0.5687361980351593,1,37
 complete,fullstack,p,inclusive,cloud_tools,log,Docker,cloud_tools,0.5124714120365745,2,37
 complete,fullstack,p,inclusive,cloud_tools,log,Vite,cloud_tools,0.3381442345474961,3,37
-complete,fullstack,p,inclusive,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.3128205518868927,4,37
+complete,fullstack,p,inclusive,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.3128205518868926,4,37
 complete,fullstack,p,inclusive,cloud_tools,log,Webpack,cloud_tools,0.26495269099657914,5,37
 complete,fullstack,p,inclusive,cloud_tools,sqrt,npm,cloud_tools,0.8007375342048294,1,37
 complete,fullstack,p,inclusive,cloud_tools,sqrt,Docker,cloud_tools,0.7419840591425247,2,37
@@ -3641,7 +3641,7 @@ complete,fullstack,p,excluded,all_categories,ratio,jQuery,web,1.4736505400994908
 complete,fullstack,p,excluded,all_categories,log,JavaScript,languages,0.7152867562689795,1,98
 complete,fullstack,p,excluded,all_categories,log,HTML/CSS,languages,0.6956086097290135,2,98
 complete,fullstack,p,excluded,all_categories,log,TypeScript,languages,0.6062952660450351,3,98
-complete,fullstack,p,excluded,all_categories,log,npm,cloud_tools,0.6024214477570038,4,98
+complete,fullstack,p,excluded,all_categories,log,npm,cloud_tools,0.6024214477570037,4,98
 complete,fullstack,p,excluded,all_categories,log,SQL,languages,0.5558093765261582,5,98
 complete,fullstack,p,excluded,all_categories,sqrt,JavaScript,languages,0.9926665202449294,1,98
 complete,fullstack,p,excluded,all_categories,sqrt,HTML/CSS,languages,0.9578668272218565,2,98
@@ -3692,7 +3692,7 @@ complete,fullstack,p,excluded,databases,log,PostgreSQL,databases,0.4207717067915
 complete,fullstack,p,excluded,databases,log,MySQL,databases,0.3148113727297493,2,16
 complete,fullstack,p,excluded,databases,log,Microsoft SQL Server,databases,0.2724417802523417,3,16
 complete,fullstack,p,excluded,databases,log,SQLite,databases,0.25041987049073466,4,16
-complete,fullstack,p,excluded,databases,log,Redis,databases,0.23344579479001654,5,16
+complete,fullstack,p,excluded,databases,log,Redis,databases,0.2334457947900165,5,16
 complete,fullstack,p,excluded,databases,sqrt,PostgreSQL,databases,0.6109541629907825,1,16
 complete,fullstack,p,excluded,databases,sqrt,MySQL,databases,0.45061892748116666,2,16
 complete,fullstack,p,excluded,databases,sqrt,Microsoft SQL Server,databases,0.37842508223638793,3,16
@@ -3714,10 +3714,10 @@ complete,fullstack,p,excluded,web,ratio,jQuery,web,1.4736505400994908,3,24
 complete,fullstack,p,excluded,web,ratio,Angular,web,1.4180337603652837,4,24
 complete,fullstack,p,excluded,web,ratio,ASP.NET,web,1.3957849462365592,5,24
 complete,fullstack,p,excluded,web,log,Node.js,web,0.4725585020473216,1,24
-complete,fullstack,p,excluded,web,log,React,web,0.46928482557678336,2,24
+complete,fullstack,p,excluded,web,log,React,web,0.4692848255767833,2,24
 complete,fullstack,p,excluded,web,log,jQuery,web,0.27164357892700336,3,24
 complete,fullstack,p,excluded,web,log,Next.js,web,0.23523103045089974,4,24
-complete,fullstack,p,excluded,web,log,Express,web,0.2285150223560538,5,24
+complete,fullstack,p,excluded,web,log,Express,web,0.22851502235605378,5,24
 complete,fullstack,p,excluded,web,sqrt,Node.js,web,0.6535314121008913,1,24
 complete,fullstack,p,excluded,web,sqrt,React,web,0.6408642254159694,2,24
 complete,fullstack,p,excluded,web,sqrt,jQuery,web,0.36409500595674743,3,24
@@ -3738,11 +3738,11 @@ complete,fullstack,p,excluded,cloud_tools,ratio,Vite,cloud_tools,1.5795278116826
 complete,fullstack,p,excluded,cloud_tools,ratio,pnpm,cloud_tools,1.3677452869710935,3,37
 complete,fullstack,p,excluded,cloud_tools,ratio,Vercel,cloud_tools,1.3438383210260396,4,37
 complete,fullstack,p,excluded,cloud_tools,ratio,Yarn,cloud_tools,1.3359786880489541,5,37
-complete,fullstack,p,excluded,cloud_tools,log,npm,cloud_tools,0.6024214477570038,1,37
+complete,fullstack,p,excluded,cloud_tools,log,npm,cloud_tools,0.6024214477570037,1,37
 complete,fullstack,p,excluded,cloud_tools,log,Docker,cloud_tools,0.5086598950957553,2,37
 complete,fullstack,p,excluded,cloud_tools,log,Vite,cloud_tools,0.38760157060067146,3,37
-complete,fullstack,p,excluded,cloud_tools,log,Webpack,cloud_tools,0.3130587321500327,4,37
-complete,fullstack,p,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.30947936407183163,5,37
+complete,fullstack,p,excluded,cloud_tools,log,Webpack,cloud_tools,0.31305873215003266,4,37
+complete,fullstack,p,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.3094793640718317,5,37
 complete,fullstack,p,excluded,cloud_tools,sqrt,npm,cloud_tools,0.8345285255386123,1,37
 complete,fullstack,p,excluded,cloud_tools,sqrt,Docker,cloud_tools,0.7381723242306657,2,37
 complete,fullstack,p,excluded,cloud_tools,sqrt,Vite,cloud_tools,0.51406874312969,3,37
@@ -3791,7 +3791,7 @@ complete,fullstack,f,inclusive,languages,ratio,JavaScript,languages,1.1214316950
 complete,fullstack,f,inclusive,languages,log,JavaScript,languages,0.09952290170128933,1,9
 complete,fullstack,f,inclusive,languages,log,HTML/CSS,languages,0.09559176768775376,2,9
 complete,fullstack,f,inclusive,languages,log,TypeScript,languages,0.08153595113968674,3,9
-complete,fullstack,f,inclusive,languages,log,SQL,languages,0.07986270967811569,4,9
+complete,fullstack,f,inclusive,languages,log,SQL,languages,0.07986270967811568,4,9
 complete,fullstack,f,inclusive,languages,log,Bash/Shell (all shells),languages,0.04747734483343171,5,9
 complete,fullstack,f,inclusive,languages,sqrt,JavaScript,languages,0.14013252339304968,1,9
 complete,fullstack,f,inclusive,languages,sqrt,HTML/CSS,languages,0.13397485037988424,2,9
@@ -3814,7 +3814,7 @@ complete,fullstack,f,inclusive,databases,ratio,MySQL,databases,1.070490074699469
 complete,fullstack,f,inclusive,databases,ratio,MongoDB,databases,1.0439859833229255,4,8
 complete,fullstack,f,inclusive,databases,ratio,Redis,databases,1.031736099332287,5,8
 complete,fullstack,f,inclusive,databases,log,PostgreSQL,databases,0.11999746403221512,1,8
-complete,fullstack,f,inclusive,databases,log,MySQL,databases,0.08811520236474359,2,8
+complete,fullstack,f,inclusive,databases,log,MySQL,databases,0.0881152023647436,2,8
 complete,fullstack,f,inclusive,databases,log,Microsoft SQL Server,databases,0.07299421303862062,3,8
 complete,fullstack,f,inclusive,databases,log,SQLite,databases,0.07238402308431997,4,8
 complete,fullstack,f,inclusive,databases,log,Redis,databases,0.06650454689507544,5,8
@@ -3866,7 +3866,7 @@ complete,fullstack,f,inclusive,cloud_tools,ratio,Amazon Web Services (AWS),cloud
 complete,fullstack,f,inclusive,cloud_tools,log,npm,cloud_tools,0.07398431103686985,1,6
 complete,fullstack,f,inclusive,cloud_tools,log,Docker,cloud_tools,0.06668023057884512,2,6
 complete,fullstack,f,inclusive,cloud_tools,log,Vite,cloud_tools,0.043977058236990184,3,6
-complete,fullstack,f,inclusive,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.040703150141011536,4,6
+complete,fullstack,f,inclusive,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.04070315014101154,4,6
 complete,fullstack,f,inclusive,cloud_tools,log,Webpack,cloud_tools,0.034455329188565066,5,6
 complete,fullstack,f,inclusive,cloud_tools,sqrt,npm,cloud_tools,0.1039382927073307,1,6
 complete,fullstack,f,inclusive,cloud_tools,sqrt,Docker,cloud_tools,0.09631190374997657,2,6
@@ -3917,7 +3917,7 @@ complete,fullstack,f,excluded,languages,log,JavaScript,languages,0.1053441730122
 complete,fullstack,f,excluded,languages,log,HTML/CSS,languages,0.10244042264429494,2,9
 complete,fullstack,f,excluded,languages,log,TypeScript,languages,0.08927895965243857,3,9
 complete,fullstack,f,excluded,languages,log,SQL,languages,0.08186884509489055,4,9
-complete,fullstack,f,excluded,languages,log,Bash/Shell (all shells),languages,0.04601829497396683,5,9
+complete,fullstack,f,excluded,languages,log,Bash/Shell (all shells),languages,0.046018294973966825,5,9
 complete,fullstack,f,excluded,languages,sqrt,JavaScript,languages,0.14597184650734613,1,9
 complete,fullstack,f,excluded,languages,sqrt,HTML/CSS,languages,0.1408545434202898,2,9
 complete,fullstack,f,excluded,languages,sqrt,TypeScript,languages,0.12121239929556733,3,9
@@ -3989,7 +3989,7 @@ complete,fullstack,f,excluded,cloud_tools,ratio,npm,cloud_tools,1.24034160712466
 complete,fullstack,f,excluded,cloud_tools,ratio,Docker,cloud_tools,0.9913986567634278,4,6
 complete,fullstack,f,excluded,cloud_tools,ratio,Amazon Web Services (AWS),cloud_tools,0.9799622299922779,5,6
 complete,fullstack,f,excluded,cloud_tools,log,npm,cloud_tools,0.07872931658818268,1,6
-complete,fullstack,f,excluded,cloud_tools,log,Docker,cloud_tools,0.06651853497715492,2,6
+complete,fullstack,f,excluded,cloud_tools,log,Docker,cloud_tools,0.0665185349771549,2,6
 complete,fullstack,f,excluded,cloud_tools,log,Vite,cloud_tools,0.05061628225745633,3,6
 complete,fullstack,f,excluded,cloud_tools,log,Webpack,cloud_tools,0.04087012539450848,4,6
 complete,fullstack,f,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.040472594869235316,5,6
@@ -4067,7 +4067,7 @@ complete,backend,p,inclusive,databases,log,PostgreSQL,databases,0.48794940852345
 complete,backend,p,inclusive,databases,log,Redis,databases,0.39145605424476,2,18
 complete,backend,p,inclusive,databases,log,MySQL,databases,0.2759844454848795,3,18
 complete,backend,p,inclusive,databases,log,Elasticsearch,databases,0.21443323699429495,4,18
-complete,backend,p,inclusive,databases,log,SQLite,databases,0.19529013435714013,5,18
+complete,backend,p,inclusive,databases,log,SQLite,databases,0.19529013435714007,5,18
 complete,backend,p,inclusive,databases,sqrt,PostgreSQL,databases,0.6942852405395479,1,18
 complete,backend,p,inclusive,databases,sqrt,Redis,databases,0.5337493885880138,2,18
 complete,backend,p,inclusive,databases,sqrt,MySQL,databases,0.40255776014712263,3,18
@@ -4092,7 +4092,7 @@ complete,backend,p,inclusive,web,log,Spring Boot,web,0.2601772047527353,1,21
 complete,backend,p,inclusive,web,log,React,web,0.19941118903824728,2,21
 complete,backend,p,inclusive,web,log,Node.js,web,0.19698159927693643,3,21
 complete,backend,p,inclusive,web,log,FastAPI,web,0.1296019841279436,4,21
-complete,backend,p,inclusive,web,log,ASP.NET Core,web,0.12638784519139526,5,21
+complete,backend,p,inclusive,web,log,ASP.NET Core,web,0.1263878451913953,5,21
 complete,backend,p,inclusive,web,sqrt,Spring Boot,web,0.34414609481616926,1,21
 complete,backend,p,inclusive,web,sqrt,Node.js,web,0.3098960693619153,2,21
 complete,backend,p,inclusive,web,sqrt,React,web,0.3087546731166791,3,21
@@ -4140,7 +4140,7 @@ complete,backend,p,excluded,all_categories,ratio,Datadog,cloud_tools,1.755934934
 complete,backend,p,excluded,all_categories,ratio,Prometheus,cloud_tools,1.6553966054608007,5,96
 complete,backend,p,excluded,all_categories,log,Docker,cloud_tools,0.615976313984577,1,96
 complete,backend,p,excluded,all_categories,log,PostgreSQL,databases,0.4928237259663824,2,96
-complete,backend,p,excluded,all_categories,log,SQL,languages,0.48070527779454575,3,96
+complete,backend,p,excluded,all_categories,log,SQL,languages,0.48070527779454586,3,96
 complete,backend,p,excluded,all_categories,log,Amazon Web Services (AWS),cloud_tools,0.4278564976596414,4,96
 complete,backend,p,excluded,all_categories,log,Redis,databases,0.41071687404626483,5,96
 complete,backend,p,excluded,all_categories,sqrt,Docker,cloud_tools,0.8695431876250264,1,96
@@ -4163,7 +4163,7 @@ complete,backend,p,excluded,languages,ratio,Elixir,languages,1.4131036740869118,
 complete,backend,p,excluded,languages,ratio,Groovy,languages,1.2842999597971168,3,21
 complete,backend,p,excluded,languages,ratio,Go,languages,1.2628476337222911,4,21
 complete,backend,p,excluded,languages,ratio,Java,languages,1.1768093967343842,5,21
-complete,backend,p,excluded,languages,log,SQL,languages,0.48070527779454575,1,21
+complete,backend,p,excluded,languages,log,SQL,languages,0.48070527779454586,1,21
 complete,backend,p,excluded,languages,log,JavaScript,languages,0.3848511374850677,2,21
 complete,backend,p,excluded,languages,log,Python,languages,0.3623517574425282,3,21
 complete,backend,p,excluded,languages,log,Bash/Shell (all shells),languages,0.3576945997911799,4,21
@@ -4190,7 +4190,7 @@ complete,backend,p,excluded,databases,ratio,Elasticsearch,databases,1.3756399638
 complete,backend,p,excluded,databases,ratio,Dynamodb,databases,1.331526628027465,5,18
 complete,backend,p,excluded,databases,log,PostgreSQL,databases,0.4928237259663824,1,18
 complete,backend,p,excluded,databases,log,Redis,databases,0.41071687404626483,2,18
-complete,backend,p,excluded,databases,log,MySQL,databases,0.27398585428555516,3,18
+complete,backend,p,excluded,databases,log,MySQL,databases,0.2739858542855552,3,18
 complete,backend,p,excluded,databases,log,Elasticsearch,databases,0.22377591198023902,4,18
 complete,backend,p,excluded,databases,log,SQLite,databases,0.18980323511416902,5,18
 complete,backend,p,excluded,databases,sqrt,PostgreSQL,databases,0.6991626419724882,1,18
@@ -4217,7 +4217,7 @@ complete,backend,p,excluded,web,log,Spring Boot,web,0.2837048654321586,1,21
 complete,backend,p,excluded,web,log,React,web,0.19165455651960778,2,21
 complete,backend,p,excluded,web,log,Node.js,web,0.18797662243774332,3,21
 complete,backend,p,excluded,web,log,FastAPI,web,0.13058169975370781,4,21
-complete,backend,p,excluded,web,log,ASP.NET Core,web,0.12454792268410482,5,21
+complete,backend,p,excluded,web,log,ASP.NET Core,web,0.12454792268410485,5,21
 complete,backend,p,excluded,web,sqrt,Spring Boot,web,0.36855660350238506,1,21
 complete,backend,p,excluded,web,sqrt,React,web,0.3009012629397755,2,21
 complete,backend,p,excluded,web,sqrt,Node.js,web,0.30072906836979907,3,21
@@ -4242,7 +4242,7 @@ complete,backend,p,excluded,cloud_tools,log,Docker,cloud_tools,0.615976313984577
 complete,backend,p,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.4278564976596414,2,36
 complete,backend,p,excluded,cloud_tools,log,Kubernetes,cloud_tools,0.40275036326323105,3,36
 complete,backend,p,excluded,cloud_tools,log,npm,cloud_tools,0.33159693094105286,4,36
-complete,backend,p,excluded,cloud_tools,log,Pip,cloud_tools,0.2547903716039465,5,36
+complete,backend,p,excluded,cloud_tools,log,Pip,cloud_tools,0.25479037160394646,5,36
 complete,backend,p,excluded,cloud_tools,sqrt,Docker,cloud_tools,0.8695431876250264,1,36
 complete,backend,p,excluded,cloud_tools,sqrt,Amazon Web Services (AWS),cloud_tools,0.5947293609564556,2,36
 complete,backend,p,excluded,cloud_tools,sqrt,Kubernetes,cloud_tools,0.5366249235996008,3,36
@@ -4315,7 +4315,7 @@ complete,backend,f,inclusive,databases,ratio,MySQL,databases,0.9639118009749056,
 complete,backend,f,inclusive,databases,ratio,MongoDB,databases,0.9564228089241305,5,8
 complete,backend,f,inclusive,databases,log,PostgreSQL,databases,0.1300655855902876,1,8
 complete,backend,f,inclusive,databases,log,Redis,databases,0.10429943933929774,2,8
-complete,backend,f,inclusive,databases,log,MySQL,databases,0.07358109928266873,3,8
+complete,backend,f,inclusive,databases,log,MySQL,databases,0.07358109928266875,3,8
 complete,backend,f,inclusive,databases,log,Elasticsearch,databases,0.057136832925548914,4,8
 complete,backend,f,inclusive,databases,log,SQLite,databases,0.05208181607388725,5,8
 complete,backend,f,inclusive,databases,sqrt,PostgreSQL,databases,0.18459952379999478,1,8
@@ -4440,7 +4440,7 @@ complete,backend,f,excluded,databases,ratio,MySQL,databases,0.9567551171519749,4
 complete,backend,f,excluded,databases,ratio,MongoDB,databases,0.9478613090079423,5,8
 complete,backend,f,excluded,databases,log,PostgreSQL,databases,0.13159407390079925,1,8
 complete,backend,f,excluded,databases,log,Redis,databases,0.10959690304193957,2,8
-complete,backend,f,excluded,databases,log,MySQL,databases,0.07318309792049703,3,8
+complete,backend,f,excluded,databases,log,MySQL,databases,0.07318309792049701,3,8
 complete,backend,f,excluded,databases,log,Elasticsearch,databases,0.0597184522301731,4,8
 complete,backend,f,excluded,databases,log,SQLite,databases,0.05071805271941593,5,8
 complete,backend,f,excluded,databases,sqrt,PostgreSQL,databases,0.18612937385923048,1,8
@@ -4464,7 +4464,7 @@ complete,backend,f,excluded,web,ratio,Django,web,1.2602089642421674,3,12
 complete,backend,f,excluded,web,ratio,Flask,web,1.1784314960678912,4,12
 complete,backend,f,excluded,web,ratio,ASP.NET Core,web,1.164367631452579,5,12
 complete,backend,f,excluded,web,log,Spring Boot,web,0.10499181005236255,1,12
-complete,backend,f,excluded,web,log,React,web,0.0739951762811315,2,12
+complete,backend,f,excluded,web,log,React,web,0.07399517628113149,2,12
 complete,backend,f,excluded,web,log,Node.js,web,0.07277659314605557,3,12
 complete,backend,f,excluded,web,log,FastAPI,web,0.049549540734918,4,12
 complete,backend,f,excluded,web,log,ASP.NET Core,web,0.04763590379731936,5,12
@@ -4492,7 +4492,7 @@ complete,backend,f,excluded,cloud_tools,log,Docker,cloud_tools,0.086584659022244
 complete,backend,f,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.06009365633575011,2,6
 complete,backend,f,excluded,cloud_tools,log,Kubernetes,cloud_tools,0.056422692677456227,3,6
 complete,backend,f,excluded,cloud_tools,log,npm,cloud_tools,0.04675871368787861,4,6
-complete,backend,f,excluded,cloud_tools,log,Pip,cloud_tools,0.035879982944726774,5,6
+complete,backend,f,excluded,cloud_tools,log,Pip,cloud_tools,0.03587998294472677,5,6
 complete,backend,f,excluded,cloud_tools,sqrt,Docker,cloud_tools,0.12070830098154166,1,6
 complete,backend,f,excluded,cloud_tools,sqrt,Amazon Web Services (AWS),cloud_tools,0.08255917788392736,2,6
 complete,backend,f,excluded,cloud_tools,sqrt,Kubernetes,cloud_tools,0.07449323243964096,3,6
@@ -4563,7 +4563,7 @@ complete,frontend,p,inclusive,databases,ratio,Firebase Realtime Database,databas
 complete,frontend,p,inclusive,databases,ratio,Cloud Firestore,databases,1.431496813906108,3,12
 complete,frontend,p,inclusive,databases,ratio,MongoDB,databases,1.2551754040204968,4,12
 complete,frontend,p,inclusive,databases,ratio,MySQL,databases,0.9822724075229285,5,12
-complete,frontend,p,inclusive,databases,log,PostgreSQL,databases,0.31839947652882844,1,12
+complete,frontend,p,inclusive,databases,log,PostgreSQL,databases,0.3183994765288285,1,12
 complete,frontend,p,inclusive,databases,log,MySQL,databases,0.2910935773985034,2,12
 complete,frontend,p,inclusive,databases,log,MongoDB,databases,0.28531889010922945,3,12
 complete,frontend,p,inclusive,databases,log,Supabase,databases,0.16510173012290708,4,12
@@ -4689,8 +4689,8 @@ complete,frontend,p,excluded,databases,ratio,Cloud Firestore,databases,1.4531295
 complete,frontend,p,excluded,databases,ratio,MongoDB,databases,1.2663238440019746,4,12
 complete,frontend,p,excluded,databases,ratio,MySQL,databases,0.9816719992498554,5,12
 complete,frontend,p,excluded,databases,log,PostgreSQL,databases,0.3170302531514634,1,12
-complete,frontend,p,excluded,databases,log,MySQL,databases,0.2909647017624787,2,12
-complete,frontend,p,excluded,databases,log,MongoDB,databases,0.28704902851503444,3,12
+complete,frontend,p,excluded,databases,log,MySQL,databases,0.29096470176247874,2,12
+complete,frontend,p,excluded,databases,log,MongoDB,databases,0.2870490285150344,3,12
 complete,frontend,p,excluded,databases,log,Supabase,databases,0.1687181398698814,4,12
 complete,frontend,p,excluded,databases,log,SQLite,databases,0.15027795495651478,5,12
 complete,frontend,p,excluded,databases,sqrt,PostgreSQL,databases,0.47818994350881255,1,12
@@ -4741,7 +4741,7 @@ complete,frontend,p,excluded,cloud_tools,ratio,Vite,cloud_tools,2.06915660784636
 complete,frontend,p,excluded,cloud_tools,log,Vite,cloud_tools,0.7127560190372543,1,33
 complete,frontend,p,excluded,cloud_tools,log,npm,cloud_tools,0.6706954882834054,2,33
 complete,frontend,p,excluded,cloud_tools,log,Webpack,cloud_tools,0.5489108177267472,3,33
-complete,frontend,p,excluded,cloud_tools,log,Docker,cloud_tools,0.4273157786744831,4,33
+complete,frontend,p,excluded,cloud_tools,log,Docker,cloud_tools,0.427315778674483,4,33
 complete,frontend,p,excluded,cloud_tools,log,Yarn,cloud_tools,0.41432860971789043,5,33
 complete,frontend,p,excluded,cloud_tools,sqrt,npm,cloud_tools,0.9257308646114554,1,33
 complete,frontend,p,excluded,cloud_tools,sqrt,Vite,cloud_tools,0.9142730898930579,2,33
@@ -4817,7 +4817,7 @@ complete,frontend,f,inclusive,databases,log,PostgreSQL,databases,0.1388229745006
 complete,frontend,f,inclusive,databases,log,MySQL,databases,0.12592347910086651,2,8
 complete,frontend,f,inclusive,databases,log,MongoDB,databases,0.12195255853948185,3,8
 complete,frontend,f,inclusive,databases,log,Supabase,databases,0.06892533120133867,4,8
-complete,frontend,f,inclusive,databases,log,SQLite,databases,0.06653327377216386,5,8
+complete,frontend,f,inclusive,databases,log,SQLite,databases,0.06653327377216385,5,8
 complete,frontend,f,inclusive,databases,sqrt,PostgreSQL,databases,0.19548432614150438,1,8
 complete,frontend,f,inclusive,databases,sqrt,MySQL,databases,0.17187079575734251,2,8
 complete,frontend,f,inclusive,databases,sqrt,MongoDB,databases,0.16022672266601656,3,8
@@ -4888,7 +4888,7 @@ complete,frontend,f,excluded,all_categories,ratio,Vercel,cloud_tools,2.594604646
 complete,frontend,f,excluded,all_categories,ratio,Webpack,cloud_tools,2.292765040531568,3,30
 complete,frontend,f,excluded,all_categories,ratio,pnpm,cloud_tools,2.2158557880047285,4,30
 complete,frontend,f,excluded,all_categories,ratio,Vite,cloud_tools,2.203233434455345,5,30
-complete,frontend,f,excluded,all_categories,log,TypeScript,languages,0.16660356639432028,1,30
+complete,frontend,f,excluded,all_categories,log,TypeScript,languages,0.16660356639432025,1,30
 complete,frontend,f,excluded,all_categories,log,JavaScript,languages,0.162122343086412,2,30
 complete,frontend,f,excluded,all_categories,log,HTML/CSS,languages,0.15652448455132942,3,30
 complete,frontend,f,excluded,all_categories,log,React,web,0.15109909795635973,4,30
@@ -4913,7 +4913,7 @@ complete,frontend,f,excluded,languages,ratio,HTML/CSS,languages,1.55403845055003
 complete,frontend,f,excluded,languages,ratio,JavaScript,languages,1.5118139529835888,3,6
 complete,frontend,f,excluded,languages,ratio,Bash/Shell (all shells),languages,0.9328432216289877,4,6
 complete,frontend,f,excluded,languages,ratio,SQL,languages,0.7752884127353425,5,6
-complete,frontend,f,excluded,languages,log,TypeScript,languages,0.16660356639432028,1,6
+complete,frontend,f,excluded,languages,log,TypeScript,languages,0.16660356639432025,1,6
 complete,frontend,f,excluded,languages,log,JavaScript,languages,0.162122343086412,2,6
 complete,frontend,f,excluded,languages,log,HTML/CSS,languages,0.15652448455132942,3,6
 complete,frontend,f,excluded,languages,log,Bash/Shell (all shells),languages,0.04755826195770511,4,6
@@ -4942,7 +4942,7 @@ complete,frontend,f,excluded,databases,log,PostgreSQL,databases,0.13912370774244
 complete,frontend,f,excluded,databases,log,MySQL,databases,0.12662354177301197,2,8
 complete,frontend,f,excluded,databases,log,MongoDB,databases,0.12332503686848774,3,8
 complete,frontend,f,excluded,databases,log,Supabase,databases,0.07065441617229284,4,8
-complete,frontend,f,excluded,databases,log,SQLite,databases,0.06647430297552306,5,8
+complete,frontend,f,excluded,databases,log,SQLite,databases,0.06647430297552308,5,8
 complete,frontend,f,excluded,databases,sqrt,PostgreSQL,databases,0.19578556323275167,1,8
 complete,frontend,f,excluded,databases,sqrt,MySQL,databases,0.172577883263794,2,8
 complete,frontend,f,excluded,databases,sqrt,MongoDB,databases,0.16164822952253532,3,8
@@ -5016,7 +5016,7 @@ complete,desktop,p,inclusive,all_categories,ratio,Visual Basic (.Net),languages,
 complete,desktop,p,inclusive,all_categories,log,SQL,languages,0.5504262808574447,1,87
 complete,desktop,p,inclusive,all_categories,log,C#,languages,0.520206920853681,2,87
 complete,desktop,p,inclusive,all_categories,log,Microsoft SQL Server,databases,0.472638907464818,3,87
-complete,desktop,p,inclusive,all_categories,log,JavaScript,languages,0.4583217472212577,4,87
+complete,desktop,p,inclusive,all_categories,log,JavaScript,languages,0.4583217472212576,4,87
 complete,desktop,p,inclusive,all_categories,log,HTML/CSS,languages,0.453233200286362,5,87
 complete,desktop,p,inclusive,all_categories,sqrt,SQL,languages,0.784773963061591,1,87
 complete,desktop,p,inclusive,all_categories,sqrt,C#,languages,0.6849377242511725,2,87
@@ -5040,7 +5040,7 @@ complete,desktop,p,inclusive,languages,ratio,C++,languages,1.8757558947045925,4,
 complete,desktop,p,inclusive,languages,ratio,C#,languages,1.6626501551218298,5,23
 complete,desktop,p,inclusive,languages,log,SQL,languages,0.5504262808574447,1,23
 complete,desktop,p,inclusive,languages,log,C#,languages,0.520206920853681,2,23
-complete,desktop,p,inclusive,languages,log,JavaScript,languages,0.4583217472212577,3,23
+complete,desktop,p,inclusive,languages,log,JavaScript,languages,0.4583217472212576,3,23
 complete,desktop,p,inclusive,languages,log,HTML/CSS,languages,0.453233200286362,4,23
 complete,desktop,p,inclusive,languages,log,PowerShell,languages,0.36675807783428743,5,23
 complete,desktop,p,inclusive,languages,sqrt,SQL,languages,0.784773963061591,1,23
@@ -5065,7 +5065,7 @@ complete,desktop,p,inclusive,databases,ratio,H2,databases,1.2434531054050957,4,1
 complete,desktop,p,inclusive,databases,ratio,SQLite,databases,1.1766488155004644,5,14
 complete,desktop,p,inclusive,databases,log,Microsoft SQL Server,databases,0.472638907464818,1,14
 complete,desktop,p,inclusive,databases,log,SQLite,databases,0.36610364254466704,2,14
-complete,desktop,p,inclusive,databases,log,PostgreSQL,databases,0.3026161772767326,3,14
+complete,desktop,p,inclusive,databases,log,PostgreSQL,databases,0.30261617727673257,3,14
 complete,desktop,p,inclusive,databases,log,MySQL,databases,0.2249624313498534,4,14
 complete,desktop,p,inclusive,databases,log,Oracle,databases,0.17291030042034478,5,14
 complete,desktop,p,inclusive,databases,sqrt,Microsoft SQL Server,databases,0.6258599197179499,1,14
@@ -5142,7 +5142,7 @@ complete,desktop,p,excluded,all_categories,log,SQL,languages,0.5511034441835563,
 complete,desktop,p,excluded,all_categories,log,C#,languages,0.5270785530557394,2,87
 complete,desktop,p,excluded,all_categories,log,Microsoft SQL Server,databases,0.4783141717626008,3,87
 complete,desktop,p,excluded,all_categories,log,JavaScript,languages,0.45717074608486835,4,87
-complete,desktop,p,excluded,all_categories,log,HTML/CSS,languages,0.4524689307413902,5,87
+complete,desktop,p,excluded,all_categories,log,HTML/CSS,languages,0.45246893074139033,5,87
 complete,desktop,p,excluded,all_categories,sqrt,SQL,languages,0.7854513851939404,1,87
 complete,desktop,p,excluded,all_categories,sqrt,C#,languages,0.6920418276875195,2,87
 complete,desktop,p,excluded,all_categories,sqrt,JavaScript,languages,0.6781493738212478,3,87
@@ -5166,7 +5166,7 @@ complete,desktop,p,excluded,languages,ratio,C#,languages,1.6973186886517562,5,23
 complete,desktop,p,excluded,languages,log,SQL,languages,0.5511034441835563,1,23
 complete,desktop,p,excluded,languages,log,C#,languages,0.5270785530557394,2,23
 complete,desktop,p,excluded,languages,log,JavaScript,languages,0.45717074608486835,3,23
-complete,desktop,p,excluded,languages,log,HTML/CSS,languages,0.4524689307413902,4,23
+complete,desktop,p,excluded,languages,log,HTML/CSS,languages,0.45246893074139033,4,23
 complete,desktop,p,excluded,languages,log,PowerShell,languages,0.370405996702058,5,23
 complete,desktop,p,excluded,languages,sqrt,SQL,languages,0.7854513851939404,1,23
 complete,desktop,p,excluded,languages,sqrt,C#,languages,0.6920418276875195,2,23
@@ -5266,7 +5266,7 @@ complete,desktop,f,inclusive,all_categories,ratio,Oracle,databases,2.02412501201
 complete,desktop,f,inclusive,all_categories,log,Microsoft SQL Server,databases,0.16361748436945944,1,34
 complete,desktop,f,inclusive,all_categories,log,SQLite,databases,0.12785675752556427,2,34
 complete,desktop,f,inclusive,all_categories,log,ASP.NET Core,web,0.11756766125121237,3,34
-complete,desktop,f,inclusive,all_categories,log,PostgreSQL,databases,0.10679191507582109,4,34
+complete,desktop,f,inclusive,all_categories,log,PostgreSQL,databases,0.10679191507582106,4,34
 complete,desktop,f,inclusive,all_categories,log,ASP.NET,web,0.10274147224238624,5,34
 complete,desktop,f,inclusive,all_categories,sqrt,Microsoft SQL Server,databases,0.21184523249186582,1,34
 complete,desktop,f,inclusive,all_categories,sqrt,SQLite,databases,0.17282583377312594,2,34
@@ -5315,7 +5315,7 @@ complete,desktop,f,inclusive,databases,ratio,MariaDB,databases,1.007986877408811
 complete,desktop,f,inclusive,databases,ratio,MySQL,databases,1.0066239033434925,5,8
 complete,desktop,f,inclusive,databases,log,Microsoft SQL Server,databases,0.16361748436945944,1,8
 complete,desktop,f,inclusive,databases,log,SQLite,databases,0.12785675752556427,2,8
-complete,desktop,f,inclusive,databases,log,PostgreSQL,databases,0.10679191507582109,3,8
+complete,desktop,f,inclusive,databases,log,PostgreSQL,databases,0.10679191507582106,3,8
 complete,desktop,f,inclusive,databases,log,MySQL,databases,0.07929108568138468,4,8
 complete,desktop,f,inclusive,databases,log,Oracle,databases,0.059747186245428296,5,8
 complete,desktop,f,inclusive,databases,sqrt,Microsoft SQL Server,databases,0.21184523249186582,1,8
@@ -5364,7 +5364,7 @@ complete,desktop,f,inclusive,cloud_tools,ratio,Microsoft Azure,cloud_tools,1.657
 complete,desktop,f,inclusive,cloud_tools,ratio,Docker,cloud_tools,1.0304188048207605,4,7
 complete,desktop,f,inclusive,cloud_tools,ratio,npm,cloud_tools,1.024463039832337,5,7
 complete,desktop,f,inclusive,cloud_tools,log,NuGet,cloud_tools,0.07964163485349778,1,7
-complete,desktop,f,inclusive,cloud_tools,log,MSBuild,cloud_tools,0.07466842883597766,2,7
+complete,desktop,f,inclusive,cloud_tools,log,MSBuild,cloud_tools,0.07466842883597767,2,7
 complete,desktop,f,inclusive,cloud_tools,log,Docker,cloud_tools,0.07084574161693072,3,7
 complete,desktop,f,inclusive,cloud_tools,log,npm,cloud_tools,0.06218859986789134,4,7
 complete,desktop,f,inclusive,cloud_tools,log,Microsoft Azure,cloud_tools,0.05972223843323657,5,7
@@ -5415,7 +5415,7 @@ complete,desktop,f,excluded,languages,ratio,SQL,languages,1.0179866926458285,4,1
 complete,desktop,f,excluded,languages,ratio,Java,languages,1.0057499806188348,5,10
 complete,desktop,f,excluded,languages,log,SQL,languages,0.07529825652852215,1,10
 complete,desktop,f,excluded,languages,log,C#,languages,0.07223143454760206,2,10
-complete,desktop,f,excluded,languages,log,JavaScript,languages,0.0623973205320898,3,10
+complete,desktop,f,excluded,languages,log,JavaScript,languages,0.062397320532089816,3,10
 complete,desktop,f,excluded,languages,log,HTML/CSS,languages,0.06177050346083274,4,10
 complete,desktop,f,excluded,languages,log,PowerShell,languages,0.05072268145799148,5,10
 complete,desktop,f,excluded,languages,sqrt,SQL,languages,0.10820735848120114,1,10
@@ -5541,7 +5541,7 @@ complete,mobile,p,inclusive,languages,ratio,Java,languages,1.5167181069958848,5,
 complete,mobile,p,inclusive,languages,log,Swift,languages,1.3990205372310367,1,23
 complete,mobile,p,inclusive,languages,log,Kotlin,languages,0.9207672785545072,2,23
 complete,mobile,p,inclusive,languages,log,Dart,languages,0.7165891998742875,3,23
-complete,mobile,p,inclusive,languages,log,JavaScript,languages,0.5178039338684581,4,23
+complete,mobile,p,inclusive,languages,log,JavaScript,languages,0.5178039338684582,4,23
 complete,mobile,p,inclusive,languages,log,Java,languages,0.46147785712492345,5,23
 complete,mobile,p,inclusive,languages,sqrt,Swift,languages,1.873483051133881,1,23
 complete,mobile,p,inclusive,languages,sqrt,Kotlin,languages,1.1456612796503203,2,23
@@ -5642,7 +5642,7 @@ complete,mobile,p,excluded,all_categories,log,Swift,languages,1.4783035313113315
 complete,mobile,p,excluded,all_categories,log,Firebase,cloud_tools,1.2057764459498115,2,94
 complete,mobile,p,excluded,all_categories,log,Kotlin,languages,0.9427506285773283,3,94
 complete,mobile,p,excluded,all_categories,log,Dart,languages,0.7378827181230321,4,94
-complete,mobile,p,excluded,all_categories,log,Gradle,cloud_tools,0.6336100539936392,5,94
+complete,mobile,p,excluded,all_categories,log,Gradle,cloud_tools,0.6336100539936393,5,94
 complete,mobile,p,excluded,all_categories,sqrt,Swift,languages,2.023238195643204,1,94
 complete,mobile,p,excluded,all_categories,sqrt,Firebase,cloud_tools,1.5033882582398659,2,94
 complete,mobile,p,excluded,all_categories,sqrt,Kotlin,languages,1.1743443958128876,3,94
@@ -5739,9 +5739,9 @@ complete,mobile,p,excluded,cloud_tools,ratio,Supabase,cloud_tools,2.572876881801
 complete,mobile,p,excluded,cloud_tools,ratio,Homebrew,cloud_tools,1.8599562965166156,4,35
 complete,mobile,p,excluded,cloud_tools,ratio,Google Cloud,cloud_tools,1.7752407667473917,5,35
 complete,mobile,p,excluded,cloud_tools,log,Firebase,cloud_tools,1.2057764459498115,1,35
-complete,mobile,p,excluded,cloud_tools,log,Gradle,cloud_tools,0.6336100539936392,2,35
+complete,mobile,p,excluded,cloud_tools,log,Gradle,cloud_tools,0.6336100539936393,2,35
 complete,mobile,p,excluded,cloud_tools,log,Homebrew,cloud_tools,0.5384296968112325,3,35
-complete,mobile,p,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.47240744089825065,4,35
+complete,mobile,p,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.47240744089825076,4,35
 complete,mobile,p,excluded,cloud_tools,log,npm,cloud_tools,0.4373327147066756,5,35
 complete,mobile,p,excluded,cloud_tools,sqrt,Firebase,cloud_tools,1.5033882582398659,1,35
 complete,mobile,p,excluded,cloud_tools,sqrt,Gradle,cloud_tools,0.7913149828175294,2,35
@@ -5864,8 +5864,8 @@ complete,mobile,f,inclusive,cloud_tools,ratio,Homebrew,cloud_tools,1.90435467072
 complete,mobile,f,inclusive,cloud_tools,ratio,Google Cloud,cloud_tools,1.819701162549682,4,8
 complete,mobile,f,inclusive,cloud_tools,ratio,npm,cloud_tools,0.9973512061751162,5,8
 complete,mobile,f,inclusive,cloud_tools,log,Firebase,cloud_tools,0.1583295281401144,1,8
-complete,mobile,f,inclusive,cloud_tools,log,Gradle,cloud_tools,0.08419161454976135,2,8
-complete,mobile,f,inclusive,cloud_tools,log,Homebrew,cloud_tools,0.07228550652869085,3,8
+complete,mobile,f,inclusive,cloud_tools,log,Gradle,cloud_tools,0.08419161454976133,2,8
+complete,mobile,f,inclusive,cloud_tools,log,Homebrew,cloud_tools,0.07228550652869083,3,8
 complete,mobile,f,inclusive,cloud_tools,log,Google Cloud,cloud_tools,0.06347876531659839,4,8
 complete,mobile,f,inclusive,cloud_tools,log,npm,cloud_tools,0.05938547797694455,5,8
 complete,mobile,f,inclusive,cloud_tools,sqrt,Firebase,cloud_tools,0.197313227703152,1,8
@@ -5989,10 +5989,10 @@ complete,mobile,f,excluded,cloud_tools,ratio,Homebrew,cloud_tools,1.927683145695
 complete,mobile,f,excluded,cloud_tools,ratio,Google Cloud,cloud_tools,1.839882857472866,4,8
 complete,mobile,f,excluded,cloud_tools,ratio,npm,cloud_tools,0.9973158559005065,5,8
 complete,mobile,f,excluded,cloud_tools,log,Firebase,cloud_tools,0.16222380853499574,1,8
-complete,mobile,f,excluded,cloud_tools,log,Gradle,cloud_tools,0.08545918772462618,2,8
-complete,mobile,f,excluded,cloud_tools,log,Homebrew,cloud_tools,0.07282788982883215,3,8
+complete,mobile,f,excluded,cloud_tools,log,Gradle,cloud_tools,0.0854591877246262,2,8
+complete,mobile,f,excluded,cloud_tools,log,Homebrew,cloud_tools,0.07282788982883216,3,8
 complete,mobile,f,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.06391549154883294,4,8
-complete,mobile,f,excluded,cloud_tools,log,npm,cloud_tools,0.05938395873078971,5,8
+complete,mobile,f,excluded,cloud_tools,log,npm,cloud_tools,0.059383958730789714,5,8
 complete,mobile,f,excluded,cloud_tools,sqrt,Firebase,cloud_tools,0.20250664087370457,1,8
 complete,mobile,f,excluded,cloud_tools,sqrt,Gradle,cloud_tools,0.10659025582055848,2,8
 complete,mobile,f,excluded,cloud_tools,sqrt,Homebrew,cloud_tools,0.09412951148716578,3,8
@@ -6039,10 +6039,10 @@ complete,ml_engineer,p,inclusive,languages,ratio,Python,languages,1.619937313938
 complete,ml_engineer,p,inclusive,languages,ratio,C++,languages,1.2953678025206623,4,20
 complete,ml_engineer,p,inclusive,languages,ratio,Assembly,languages,1.2678653014055739,5,20
 complete,ml_engineer,p,inclusive,languages,log,Python,languages,0.9225111344834289,1,20
-complete,ml_engineer,p,inclusive,languages,log,SQL,languages,0.4547719406661801,2,20
+complete,ml_engineer,p,inclusive,languages,log,SQL,languages,0.45477194066618004,2,20
 complete,ml_engineer,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.41054966291380723,3,20
 complete,ml_engineer,p,inclusive,languages,log,JavaScript,languages,0.3612841886650938,4,20
-complete,ml_engineer,p,inclusive,languages,log,HTML/CSS,languages,0.3439313188113526,5,20
+complete,ml_engineer,p,inclusive,languages,log,HTML/CSS,languages,0.3439313188113525,5,20
 complete,ml_engineer,p,inclusive,languages,sqrt,Python,languages,1.21906430704867,1,20
 complete,ml_engineer,p,inclusive,languages,sqrt,SQL,languages,0.6645169283611505,2,20
 complete,ml_engineer,p,inclusive,languages,sqrt,Bash/Shell (all shells),languages,0.5840478037992106,3,20
@@ -6090,7 +6090,7 @@ complete,ml_engineer,p,inclusive,web,ratio,Next.js,web,1.0642314828300226,4,19
 complete,ml_engineer,p,inclusive,web,ratio,AngularJS,web,1.0030168477968955,5,19
 complete,ml_engineer,p,inclusive,web,log,FastAPI,web,1.046333710540371,1,19
 complete,ml_engineer,p,inclusive,web,log,Flask,web,0.41528165249337085,2,19
-complete,ml_engineer,p,inclusive,web,log,React,web,0.2959673824269069,3,19
+complete,ml_engineer,p,inclusive,web,log,React,web,0.29596738242690684,3,19
 complete,ml_engineer,p,inclusive,web,log,Node.js,web,0.24968482651510213,4,19
 complete,ml_engineer,p,inclusive,web,log,Django,web,0.2492750807649247,5,19
 complete,ml_engineer,p,inclusive,web,sqrt,FastAPI,web,1.3002400707742363,1,19
@@ -6242,7 +6242,7 @@ complete,ml_engineer,p,excluded,cloud_tools,log,Pip,cloud_tools,0.79457415106129
 complete,ml_engineer,p,excluded,cloud_tools,log,Docker,cloud_tools,0.6147500267863112,2,36
 complete,ml_engineer,p,excluded,cloud_tools,log,Poetry,cloud_tools,0.44165109510420114,3,36
 complete,ml_engineer,p,excluded,cloud_tools,log,Amazon Web Services (AWS),cloud_tools,0.43068947389645995,4,36
-complete,ml_engineer,p,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.3855608803554226,5,36
+complete,ml_engineer,p,excluded,cloud_tools,log,Google Cloud,cloud_tools,0.38556088035542263,5,36
 complete,ml_engineer,p,excluded,cloud_tools,sqrt,Pip,cloud_tools,1.0321242866831928,1,36
 complete,ml_engineer,p,excluded,cloud_tools,sqrt,Docker,cloud_tools,0.8698267429778759,2,36
 complete,ml_engineer,p,excluded,cloud_tools,sqrt,Amazon Web Services (AWS),cloud_tools,0.600355311322211,3,36
@@ -6340,7 +6340,7 @@ complete,ml_engineer,f,inclusive,web,ratio,Next.js,web,1.1226656153438233,4,7
 complete,ml_engineer,f,inclusive,web,ratio,React,web,0.9896704978498229,5,7
 complete,ml_engineer,f,inclusive,web,log,FastAPI,web,0.28329263494758233,1,7
 complete,ml_engineer,f,inclusive,web,log,Flask,web,0.11295447428529051,2,7
-complete,ml_engineer,f,inclusive,web,log,React,web,0.08111759608678051,3,7
+complete,ml_engineer,f,inclusive,web,log,React,web,0.0811175960867805,3,7
 complete,ml_engineer,f,inclusive,web,log,Node.js,web,0.06851848402242824,4,7
 complete,ml_engineer,f,inclusive,web,log,Django,web,0.0679398943533385,5,7
 complete,ml_engineer,f,inclusive,web,sqrt,FastAPI,web,0.3520621686077237,1,7
@@ -6416,7 +6416,7 @@ complete,ml_engineer,f,excluded,languages,ratio,HTML/CSS,languages,0.86957544237
 complete,ml_engineer,f,excluded,languages,log,Python,languages,0.15863964736405903,1,7
 complete,ml_engineer,f,excluded,languages,log,SQL,languages,0.07843621392043404,2,7
 complete,ml_engineer,f,excluded,languages,log,Bash/Shell (all shells),languages,0.07075477974255098,3,7
-complete,ml_engineer,f,excluded,languages,log,JavaScript,languages,0.062393270083173955,4,7
+complete,ml_engineer,f,excluded,languages,log,JavaScript,languages,0.06239327008317395,4,7
 complete,ml_engineer,f,excluded,languages,log,HTML/CSS,languages,0.05938955366094998,5,7
 complete,ml_engineer,f,excluded,languages,sqrt,Python,languages,0.20666719114128085,1,7
 complete,ml_engineer,f,excluded,languages,sqrt,SQL,languages,0.11213818224860216,2,7
@@ -6465,7 +6465,7 @@ complete,ml_engineer,f,excluded,web,ratio,Next.js,web,1.1244397691308312,4,7
 complete,ml_engineer,f,excluded,web,ratio,React,web,0.9895390224382091,5,7
 complete,ml_engineer,f,excluded,web,log,FastAPI,web,0.28895030652454556,1,7
 complete,ml_engineer,f,excluded,web,log,Flask,web,0.11410537584203741,2,7
-complete,ml_engineer,f,excluded,web,log,React,web,0.081109804536071,3,7
+complete,ml_engineer,f,excluded,web,log,React,web,0.08110980453607099,3,7
 complete,ml_engineer,f,excluded,web,log,Node.js,web,0.06842089638196902,4,7
 complete,ml_engineer,f,excluded,web,log,Django,web,0.06841161471510533,5,7
 complete,ml_engineer,f,excluded,web,sqrt,FastAPI,web,0.35921194202790296,1,7
@@ -6514,7 +6514,7 @@ complete,embedded,p,inclusive,all_categories,ratio,MATLAB,languages,4.9396883900
 complete,embedded,p,inclusive,all_categories,ratio,C,languages,4.419053688736991,4,95
 complete,embedded,p,inclusive,all_categories,ratio,MicroPython,languages,3.9936791015294317,5,95
 complete,embedded,p,inclusive,all_categories,log,C,languages,1.2824224739831582,1,95
-complete,embedded,p,inclusive,all_categories,log,C++,languages,1.1423176631052079,2,95
+complete,embedded,p,inclusive,all_categories,log,C++,languages,1.142317663105208,2,95
 complete,embedded,p,inclusive,all_categories,log,Ninja,cloud_tools,0.8862792206785134,3,95
 complete,embedded,p,inclusive,all_categories,log,Make,cloud_tools,0.8426770141788857,4,95
 complete,embedded,p,inclusive,all_categories,log,Python,languages,0.7380195712172226,5,95
@@ -6539,7 +6539,7 @@ complete,embedded,p,inclusive,languages,ratio,C,languages,4.419053688736991,3,27
 complete,embedded,p,inclusive,languages,ratio,MicroPython,languages,3.9936791015294317,4,27
 complete,embedded,p,inclusive,languages,ratio,C++,languages,3.9269527721551536,5,27
 complete,embedded,p,inclusive,languages,log,C,languages,1.2824224739831582,1,27
-complete,embedded,p,inclusive,languages,log,C++,languages,1.1423176631052079,2,27
+complete,embedded,p,inclusive,languages,log,C++,languages,1.142317663105208,2,27
 complete,embedded,p,inclusive,languages,log,Python,languages,0.7380195712172226,3,27
 complete,embedded,p,inclusive,languages,log,Bash/Shell (all shells),languages,0.632991089767836,4,27
 complete,embedded,p,inclusive,languages,log,Assembly,languages,0.5618402871657829,5,27
@@ -6590,7 +6590,7 @@ complete,embedded,p,inclusive,web,ratio,Django,web,1.179307706353416,4,21
 complete,embedded,p,inclusive,web,ratio,Vue.js,web,1.1252743058868429,5,21
 complete,embedded,p,inclusive,web,log,Node.js,web,0.3819272077319909,1,21
 complete,embedded,p,inclusive,web,log,Flask,web,0.30222674906470853,2,21
-complete,embedded,p,inclusive,web,log,React,web,0.21131836596594492,3,21
+complete,embedded,p,inclusive,web,log,React,web,0.21131836596594497,3,21
 complete,embedded,p,inclusive,web,log,Vue.js,web,0.1604044423763474,4,21
 complete,embedded,p,inclusive,web,log,Django,web,0.12707210631834678,5,21
 complete,embedded,p,inclusive,web,sqrt,Node.js,web,0.5473233798269198,1,21
@@ -6715,7 +6715,7 @@ complete,embedded,p,excluded,web,ratio,Django,web,1.1810090583526438,4,21
 complete,embedded,p,excluded,web,ratio,Vue.js,web,1.1264080100125158,5,21
 complete,embedded,p,excluded,web,log,Node.js,web,0.38199558135048456,1,21
 complete,embedded,p,excluded,web,log,Flask,web,0.3034817407603545,2,21
-complete,embedded,p,excluded,web,log,React,web,0.21102616308159242,3,21
+complete,embedded,p,excluded,web,log,React,web,0.21102616308159244,3,21
 complete,embedded,p,excluded,web,log,Vue.js,web,0.16051790976716115,4,21
 complete,embedded,p,excluded,web,log,Django,web,0.12719940235323615,5,21
 complete,embedded,p,excluded,web,sqrt,Node.js,web,0.5473917615255376,1,21
@@ -6765,7 +6765,7 @@ complete,embedded,f,inclusive,all_categories,ratio,C++,languages,3.0861614671296
 complete,embedded,f,inclusive,all_categories,ratio,Make,cloud_tools,2.6604073147808216,5,35
 complete,embedded,f,inclusive,all_categories,log,SQLite,databases,0.1819784199838911,1,35
 complete,embedded,f,inclusive,all_categories,log,Node.js,web,0.1365504692529127,2,35
-complete,embedded,f,inclusive,all_categories,log,C,languages,0.13021116901600827,3,35
+complete,embedded,f,inclusive,all_categories,log,C,languages,0.13021116901600824,3,35
 complete,embedded,f,inclusive,all_categories,log,PostgreSQL,databases,0.12867444280079834,4,35
 complete,embedded,f,inclusive,all_categories,log,C++,languages,0.11549001404596435,5,35
 complete,embedded,f,inclusive,all_categories,sqrt,SQLite,databases,0.23827995055591686,1,35
@@ -6788,7 +6788,7 @@ complete,embedded,f,inclusive,languages,ratio,C++,languages,3.0861614671296236,2
 complete,embedded,f,inclusive,languages,ratio,Python,languages,1.1123630619450058,3,9
 complete,embedded,f,inclusive,languages,ratio,Bash/Shell (all shells),languages,1.0834490962003724,4,9
 complete,embedded,f,inclusive,languages,ratio,Java,languages,0.9130035803472033,5,9
-complete,embedded,f,inclusive,languages,log,C,languages,0.13021116901600827,1,9
+complete,embedded,f,inclusive,languages,log,C,languages,0.13021116901600824,1,9
 complete,embedded,f,inclusive,languages,log,C++,languages,0.11549001404596435,2,9
 complete,embedded,f,inclusive,languages,log,Python,languages,0.07168258012771836,3,9
 complete,embedded,f,inclusive,languages,log,Bash/Shell (all shells),languages,0.0614171796835106,4,9
@@ -6917,7 +6917,7 @@ complete,embedded,f,excluded,languages,log,C,languages,0.13194802882692983,1,9
 complete,embedded,f,excluded,languages,log,C++,languages,0.11683237882285859,2,9
 complete,embedded,f,excluded,languages,log,Python,languages,0.07174074016431319,3,9
 complete,embedded,f,excluded,languages,log,Bash/Shell (all shells),languages,0.06145440444712026,4,9
-complete,embedded,f,excluded,languages,log,JavaScript,languages,0.042445423562269664,5,9
+complete,embedded,f,excluded,languages,log,JavaScript,languages,0.04244542356226966,5,9
 complete,embedded,f,excluded,languages,sqrt,C,languages,0.1640757404250412,1,9
 complete,embedded,f,excluded,languages,sqrt,C++,languages,0.14570155583738925,2,9
 complete,embedded,f,excluded,languages,sqrt,Python,languages,0.10115733043839653,3,9
@@ -6965,7 +6965,7 @@ complete,embedded,f,excluded,web,ratio,Node.js,web,1.2752597812197908,4,10
 complete,embedded,f,excluded,web,ratio,FastAPI,web,1.223886440655846,5,10
 complete,embedded,f,excluded,web,log,Node.js,web,0.1367158903561308,1,10
 complete,embedded,f,excluded,web,log,Flask,web,0.10642326788807416,2,10
-complete,embedded,f,excluded,web,log,React,web,0.07626810779912511,3,10
+complete,embedded,f,excluded,web,log,React,web,0.0762681077991251,3,10
 complete,embedded,f,excluded,web,log,Vue.js,web,0.05727319406003758,4,10
 complete,embedded,f,excluded,web,log,Django,web,0.04530981740803462,5,10
 complete,embedded,f,excluded,web,sqrt,Node.js,web,0.18780049119461198,1,10

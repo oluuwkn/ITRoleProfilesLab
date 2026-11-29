@@ -11,7 +11,7 @@ Stack Overflow Developer Survey 2025, файл `survey_results_public.csv` (49 1
 - `index.html` - разметка страниц
 - `styles.css` - цвета, шрифты, оформление
 - `app.js` - логика: переключатели, пересчет таблиц
-- `i18n.js` - русский и английский тексты интерфейса и переключение языка
+- `loc_ru_en.js` - русский и английский тексты интерфейса и переключение языка
 - `data.js` - сводные результаты расчетов
 
 ## Языки интерфейса / Interface languages
@@ -50,4 +50,4 @@ On the first visit, if neither a URL parameter nor a saved preference is availab
 
 Use **RU / EN** next to the site name to change the interface language. All sections, filters, tables, tooltips, and messages are translated. The choice is saved locally. Switching languages preserves the current section and filter values, without changing formulas or data. Share a link containing `?lang=en` to open the English interface directly, or `?lang=ru` for Russian.
 
-Translations are maintained in the `ru` and `en` dictionaries in `i18n.js`. HTML text uses `data-i18n` keys; generated content calls `I18N.t(key, values)`. Keep keys and interpolation placeholders consistent in both dictionaries. Technology names, role identifiers, and numerical data remain unchanged. The site remains static and requires no build step.
+Translations are maintained in the `ru` and `en` dictionaries in `loc_ru_en.js`. HTML text uses `data-i18n` keys; generated content calls `I18N.t(key, values)`. Keep keys and interpolation placeholders consistent in both dictionaries. Technology names, role identifiers, and numerical data remain unchanged. The site remains static and requires no build step.

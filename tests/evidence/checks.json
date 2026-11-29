@@ -1,0 +1,26 @@
+{
+  "passed": 21,
+  "checks": [
+    "Russian table values match the original site",
+    "Filters and numerical results survive language changes: scenario 1",
+    "Filters and numerical results survive language changes: scenario 2",
+    "Filters and numerical results survive language changes: scenario 3",
+    "Filters and numerical results survive language changes: scenario 4",
+    "Filters and numerical results survive language changes: scenario 5",
+    "Filters and numerical results survive language changes: scenario 6",
+    "English text, including generated content: overview",
+    "English text, including generated content: profiles",
+    "English text, including generated content: thresholds",
+    "English text, including generated content: methods",
+    "English text, including generated content: stability",
+    "English text, including generated content: data",
+    "Bootstrap tooltip translated",
+    "Empty-result message translated",
+    "Language persists after reload and on a new URL",
+    "Explicit URL language overrides saved choice",
+    "First-visit browser preference and fallback",
+    "Language switching works when storage is blocked",
+    "All six English views fit a mobile viewport",
+    "No uncaught browser errors"
+  ]
+}

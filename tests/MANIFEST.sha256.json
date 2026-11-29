@@ -1,0 +1,28 @@
+{
+  "normalization": "CRLF to LF for all UTF-8 text files",
+  "files": {
+    ".gitignore": "e07b3a30f5992f04f177617ba291ab1b0d0474ba93aadbe2cff00066d132dc84",
+    "README.md": "aee49fae80351ac83800aaa6d10f4a4fa09b9152e9e6fb3c98d1d73e0377de3c",
+    "app.js": "7934d72c7e6fa7be2cebc98eb4a9855fffbfb16010fde73eab26c7415c10d7b8",
+    "data.js": "2b6ebbcee3ce9ffc3e3f89693554307224d8831608637a748cf4e0d51efac31a",
+    "index.html": "eb497118f1af1ad0204950fcef080b958c3c7d0cd922d270e0e17949073404a4",
+    "loc_ru_en.js": "4c9b33c9115328c557326454cf847c3303d5199b792c2f3756df9e9a15371597",
+    "package.json": "1e24933076f7eac462a326d5abe40e2701b221001dbdb0d4959cf909d6674be3",
+    "styles.css": "75102eed942dc6a6f98ad202bc05287356a72d77d1af89aaa15563035eb71bd2",
+    "tests/README.txt": "14bc64337a805b4b6466617a4a64a0e772836173b10d2d001480b177882b09fd",
+    "tests/baseline/app.js": "797fe0643cb1e70fc3df2959868e0f0562a6ed5d0d5f2014e6827d9de745272d",
+    "tests/baseline/index.html": "0b2e715584bff903cb964b7ac748b9d6f07002b429dafbb143ec9fc2b6a6f915",
+    "tests/baseline/styles.css": "57833cf4b09a44a392fa9f75b1e89c62ad59fa118f76c0c9de02c9a3cfbd8a79",
+    "tests/evidence/checks.json": "3b37b61e5e0a2a6958563a770bf3ed744726f53387a828ba41f60862b4cd7dbe",
+    "tests/evidence/numeric_rounding_detail.json": "cf5406f82376da2800accc07862362f5d494aa229cd9d11c545faf7edac1f47e",
+    "tests/evidence/review_ui.json": "0fd9581033753df5be53ef258361e54afdfa8ce5f1956b8d4ed633a01e6cf09c",
+    "tests/evidence/verification.json": "f333737749ad4db6b7acecdbf7f15100e8a90ade55c61a77e36e1b818f2f181c",
+    "tests/fixtures.json": "5e161d88553ca12619f4c5e0497ae358700d6b83acb844f9e2a2829e7fe8cd16",
+    "tests/interface.cjs": "47f29f124c23e40661a01945526e9bfa21cc9975b45e5fd3ab4d6a360683e64c",
+    "tests/reference/build_fixtures.py": "3ffc523a4efe5b8042905f33db91694bd92bd1b3fc5348760991a5ba35ab2069",
+    "tests/reference/scores_full_precision.csv": "347090a5b697db3585fea0e8c113b5068f021f640733d7000b964bd52364ea65",
+    "tests/review_ui.cjs": "41ae851a6d254b068d24aacac47a739485260c3b0a84998605864f9e30fa3849",
+    "tests/verify.cjs": "759a5ef97e2887ee463674a83dd3d5d896cac8130adc60c703070869d66d5dda",
+    "tests/verify_manifest.py": "174b43fad1a6d5ce9e3c93a9fb4772d5deab3fbb521c93c73f611d9e2d4199ed"
+  }
+}

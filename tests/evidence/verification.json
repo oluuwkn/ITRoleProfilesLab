@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "browser": "158.0.4370.45",
+  "reference": "saved Python scores_full_precision.csv; full cohort, respondent prevalence, inclusive reference, threshold 4%",
+  "scenarios": 140,
+  "rowsChecked": 3095,
+  "numbers": 15475,
+  "errors": [],
+  "maxAbsoluteErrors": [
+    0.0004991785965736129,
+    0.004996697701173947,
+    0.000500204792562603,
+    0.000499880318084206,
+    0.0004980446854025988
+  ],
+  "timing": {
+    "iterations": 100,
+    "warmup": 20,
+    "median_ms": 1.400000000372529,
+    "p95_ms": 2.5,
+    "rows": 129,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "hardwareConcurrency": 16,
+    "viewport": [
+      1280,
+      900
+    ],
+    "scope": "Synchronous change handler and DOM rebuild; excludes paint, network and page loading"
+  }
+}

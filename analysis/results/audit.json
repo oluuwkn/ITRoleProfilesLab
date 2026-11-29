@@ -16,11 +16,13 @@
   "versions": {
     "python": "3.12.14",
     "numpy": "2.3.5",
-    "pandas": "2.2.3",
+    "pandas": "3.0.1",
     "scipy": "1.17.0"
   },
   "seed": 2026,
   "bootstrap_replicates": 1000,
+  "control_seed": 2027,
+  "control_replicates": 1000,
   "duplicate_tokens_removed": 0,
   "technology_count": 142,
   "global_answered": {
@@ -39,17 +41,23 @@
     "embedded": true
   },
   "complete_cases": 17691,
-  "legacy": {
-    "computed_pairs": 228,
-    "saved_survey_pairs": 228,
-    "key_counts": {
-      "both": 228,
-      "left_only": 0,
-      "right_only": 0
+  "bootstrap_provenance": "Published replicate tables from commit 75fa53095d43413b3f97194535a606b02feb9e84, reanalysed; base scores recomputed from official archive. Not a fresh bootstrap rerun.",
+  "revision": {
+    "float_vs_exact_mismatches_f_rule": 0,
+    "float_vs_exact_mismatches_p_equivalent_rule": 0,
+    "within_category_min_spearman_log": 0.9945054945054945,
+    "within_category_nonlog_all_identical": true,
+    "backend_pooled_retention": {
+      "frequency": 0.973,
+      "ratio": 0.079,
+      "log": 0.536,
+      "sqrt": 0.99,
+      "linear": 0.629
     },
-    "rounded_frequency_equal": true,
-    "rounded_ratio_equal": true,
-    "max_weight_error": 2.220446049250313e-16
+    "controls": {
+      "stratum_targets_total": 17691,
+      "replicates": 1000
+    }
   },
   "elapsed_note": "All recorded bootstrap statistics recompute role and inclusive global frequencies from the same resampled respondents."
 }

@@ -1,0 +1,23 @@
+{
+  "package_date": "2026-11-28",
+  "author": "Zhasmin Stepanenko",
+  "upstream_commit": "19b36b41020625e89d8a6c454693064aa8b277c1",
+  "upstream_analysis_blob": "475aa6042c5cc9eb53314bb090dce8ca65a9a0c3",
+  "upstream_analysis_url": "https://github.com/oluuwkn/ITRoleProfilesLab/blob/19b36b41020625e89d8a6c454693064aa8b277c1/analysis/run_analysis.py",
+  "input_csv_sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+  "controls": {
+    "replicates": 1000,
+    "seed": 2027
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 2026,
+    "provenance": "Previously saved respondent-bootstrap replicates reused; not a new complete bootstrap run. See partial verification record."
+  },
+  "environments": {
+    "controls_pandas": "3.0.1",
+    "original_bootstrap_pandas": "2.2.3"
+  },
+  "publication_status": "Prepared locally for user upload; not published by the assistant.",
+  "individual_respondent_data_included": false
+}

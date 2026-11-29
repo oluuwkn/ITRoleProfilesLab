@@ -7,6 +7,7 @@ const ROLE={fullstack:'Fullstack',backend:'Backend',frontend:'Frontend',desktop:
 let CAT,scopeItems,thItems,names;
 const METH={frequency:'p',ratio:'L',log:'Slog',sqrt:'Sroot',linear:'Slin'};
 const MKEYS=['frequency','ratio','log','sqrt','linear'];
+const methodHTML=m=>({log:'S<sub>log</sub>',sqrt:'S<sub>root</sub>',linear:'S<sub>lin</sub>'}[m]||METH[m]);
 const TH=[0.01,0.025,0.04,0.05,0.10];
 const $=id=>document.getElementById(id);
 const fmt=(x,d=3)=>x==null||isNaN(x)?'-':(I.language==='ru'?x.toFixed(d).replace('.',','):x.toFixed(d));
@@ -44,7 +45,7 @@ function renderProfiles(){
   const r=rankMin(rows.map(x=>x[sort]));rows.forEach((x,j)=>x.rank=r[j]);rows.sort((a,b)=>a.rank-b.rank||a.name.localeCompare(b.name));
   const bootOK=key==='full|p|inclusive'&&cat==='all_categories';const mkey={freq:'frequency',ratio:'ratio',log:'log',sqrt:'sqrt',lin:'linear'}[sort];
   const maxL=Math.max(2,...rows.map(x=>x.ratio));const sym=usedDen==='p'?'p':'f';
-  const head=`<tr><th class="l">#</th><th class="l">${tr('table.technology')}</th>${cat==='all_categories'?`<th class="l">${tr('table.category')}</th>`:''}<th class="${sort==='freq'?'sortcol':''}">${sym}</th><th class="${sort==='ratio'?'sortcol':''}">L</th><th class="${sort==='log'?'sortcol':''}">Slog</th><th class="${sort==='sqrt'?'sortcol':''}">Sroot</th><th class="${sort==='lin'?'sortcol':''}">Slin</th>${bootOK?`<th title="${tr('profile.bootstrapTitle')}">${tr('profile.bootstrapHeader')}</th>`:''}</tr>`;
+  const head=`<tr><th class="l">#</th><th class="l">${tr('table.technology')}</th>${cat==='all_categories'?`<th class="l">${tr('table.category')}</th>`:''}<th class="${sort==='freq'?'sortcol':''}">${sym}</th><th class="${sort==='ratio'?'sortcol':''}">L</th><th class="${sort==='log'?'sortcol':''}">S<sub>log</sub></th><th class="${sort==='sqrt'?'sortcol':''}">S<sub>root</sub></th><th class="${sort==='lin'?'sortcol':''}">S<sub>lin</sub></th>${bootOK?`<th title="${tr('profile.bootstrapTitle')}">${tr('profile.bootstrapHeader')}</th>`:''}</tr>`;
   const body=rows.map(x=>`<tr><td class="l">${x.rank}</td><td class="name">${x.name}</td>${cat==='all_categories'?`<td class="l cat">${CAT[x.c]}</td>`:''}<td>${pct(x.freq)}<span class="ruler"><i style="width:${Math.min(100,x.freq*100)}%"></i></span></td><td>${fmt(x.ratio,2)}<span class="lmark"><span class="one" style="left:${100/maxL}%"></span><span class="pt" style="left:${Math.min(100,x.ratio/maxL*100)}%"></span></span></td><td>${fmt(x.log)}</td><td>${fmt(x.sqrt)}</td><td>${fmt(x.lin)}</td>${bootOK?`<td>${pct(D.boot_top10[role][mkey][x.i],1)}</td>`:''}</tr>`).join('');
   $('p-table').innerHTML=`<thead>${head}</thead><tbody>${body||`<tr><td class="l" colspan="9">${tr('profile.empty')}</td></tr>`}</tbody>`;
   const R=resp[role];const Ncat=cat==='all_categories'?null:(compl?null:D.eq[role][cat][0]);
@@ -68,9 +69,9 @@ $('t-val').addEventListener('input',renderThresholds);
 function heat(v){if(v==null)return '';const a=Math.max(0,Math.min(1,(v+1)/2));return `background:color-mix(in srgb,var(--accent) ${Math.round(a*a*70)}%,var(--heat0));color:${a>0.8?'#fff':'inherit'}`}
 function renderMethods(){
   const r=$('m-role').value,sc=$('m-scope').value,t=$('m-t').value,ci=+$('m-coef').value;let n=null;
-  const rows=MKEYS.map(a=>`<tr><td class="l">${METH[a]}</td>${MKEYS.map(b=>{if(a===b)return `<td class="v" style="${heat(1)}">1</td>`;
+  const rows=MKEYS.map(a=>`<tr><td class="l">${methodHTML(a)}</td>${MKEYS.map(b=>{if(a===b)return `<td class="v" style="${heat(1)}">1</td>`;
     const k1=`${r}|${sc}|${+t}|${a}|${b}`,k2=`${r}|${sc}|${+t}|${b}|${a}`;const v=D.corr[k1]||D.corr[k2];if(v)n=v[2];const x=v?v[ci]:null;return `<td class="v" style="${heat(x)}">${fmt(x,3)}</td>`}).join('')}</tr>`).join('');
-  $('m-table').innerHTML=`<thead><tr><th class="l"></th>${MKEYS.map(m=>`<th>${METH[m]}</th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
+  $('m-table').innerHTML=`<thead><tr><th class="l"></th>${MKEYS.map(m=>`<th>${methodHTML(m)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
   $('m-n').textContent=n!=null?tr('methods.size',{count:nf(n)}):'';
   const items=(sc==='all_categories'?['all_categories',...D.cats]:[sc]).map(s=>{const v=D.vardec[`${r}|${s}`];if(!v)return '';const tot=Math.abs(v[0])+Math.abs(v[1])+Math.abs(v[2]);
     return `<div style="margin:10px 0"><div style="display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:space-between;font-size:13px"><span>${s==='all_categories'?tr('scope.allShort'):CAT[s]} (n=${v[3]})</span><span class="cat">p ${fmt(v[0],2)} · L ${fmt(v[1],2)} · cov ${fmt(v[2],2)}</span></div><div class="stack"><span style="width:${Math.abs(v[0])/tot*100}%;background:var(--accent)"></span><span style="width:${Math.abs(v[1])/tot*100}%;background:#14B8A6"></span><span style="width:${Math.abs(v[2])/tot*100}%;background:#F59E0B"></span></div></div>`}).join('');
@@ -83,7 +84,7 @@ function heat01(v){if(v==null)return '';return `background:color-mix(in srgb,var
 function renderStability(){
   const sc=$('s-scope').value,mi=+$('s-metric').value;
   const rows=D.roles.map(r=>`<tr><td class="l">${ROLE[r]}</td>${MKEYS.map(m=>{const v=D.retention[`${r}|${sc}|${m}`];const x=v?v[mi]:null;return `<td class="v" style="${heat01(x)}">${mi===0?pct(x,1):fmt(x,3)}</td>`}).join('')}</tr>`).join('');
-  $('s-table').innerHTML=`<thead><tr><th class="l">${tr('table.role')}</th>${MKEYS.map(m=>`<th>${METH[m]}</th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
+  $('s-table').innerHTML=`<thead><tr><th class="l">${tr('table.role')}</th>${MKEYS.map(m=>`<th>${methodHTML(m)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
   const m=$('d-method').value,ds=$('d-scope').value;
   const g=(e,r)=>D.design[`${e}|${r}|${ds}|${m}`];
   const drows=D.roles.map(r=>{const b=g('background_excluded',r),c=g('complete_cases_own_sets',r);return `<tr><td class="l">${ROLE[r]}</td><td>${fmt(b&&b[0],4)}</td><td>${fmt(b&&b[1],3)}</td><td>${nf(resp[r].n_complete)}</td><td>${fmt(c&&c[0],4)}</td><td>${fmt(c&&c[1],3)}</td><td>${fmt(c&&c[2],3)}</td></tr>`}).join('');
@@ -114,7 +115,8 @@ function refreshLanguage(){
   fill('p-cat',scopeItems.map(([value,label])=>[value,value==='all_categories'?tr('scope.allShort'):label]),'databases');
   fill('p-t',thItems,0.04);
   fill('m-role',roleItems,'backend');fill('m-scope',scopeItems,'languages');fill('m-t',thItems,0.04);
-  fill('s-scope',scopeItems,'all_categories');fill('d-method',MKEYS.map(m=>[m,METH[m]]),'log');fill('d-scope',scopeItems,'all_categories');
+  fill('p-sort',[['freq',tr('rule.frequency')],['ratio',tr('rule.ratio')],['log',tr('rule.log')],['sqrt',tr('rule.sqrt')],['lin',tr('rule.linear')]],'log');
+  fill('s-scope',scopeItems,'all_categories');fill('d-method',MKEYS.map(m=>[m,tr('rule.'+m)]),'log');fill('d-scope',scopeItems,'all_categories');
   renderFacts();renderProfiles();renderThresholds();renderMethods();renderStability();renderAudit();route(false);
 }
 window.addEventListener('languagechange',refreshLanguage);
